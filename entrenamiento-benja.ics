@@ -24,8 +24,8 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:benja-plan-20261123@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261123T210000
 DTEND;TZID=America/Santiago:20261123T211200
 SUMMARY:Rutina de tobillo
@@ -41,8 +41,8 @@ DESCRIPTION:[S8 · 23–29 nov · Carga desde mañana · último finde de
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261124@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261124T214500
 DTEND;TZID=America/Santiago:20261124T223500
 SUMMARY:Bici Z2 45'
@@ -57,8 +57,8 @@ DESCRIPTION:[S8 · 23–29 nov · Carga desde mañana · último finde de
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261125@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261125T190000
 DTEND;TZID=America/Santiago:20261125T203500
 SUMMARY:Fuerza A · Vuelve la carga (movida del martes)
@@ -88,8 +88,8 @@ DESCRIPTION:[S8 · 23–29 nov · Carga desde mañana · último finde de
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261126@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 TRANSP:TRANSPARENT
@@ -108,8 +108,8 @@ DESCRIPTION:[S8 · 23–29 nov · Carga desde mañana · último finde de
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261127@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 TRANSP:TRANSPARENT
@@ -123,8 +123,8 @@ DESCRIPTION:[S8 · 23–29 nov · Carga desde mañana · último finde de
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261128@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 TRANSP:TRANSPARENT
@@ -137,8 +137,8 @@ DESCRIPTION:[S8 · 23–29 nov · Carga desde mañana · último finde de
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261129@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 TRANSP:TRANSPARENT
@@ -153,8 +153,8 @@ DESCRIPTION:[S8 · 23–29 nov · Carga desde mañana · último finde de
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261130@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
@@ -166,8 +166,8 @@ DESCRIPTION:[S9 · 30 nov – 6 dic · Fines de semana libres: sube el vo
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261201@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261201T190000
 DTEND;TZID=America/Santiago:20261201T214500
 SUMMARY:Noche: Fuerza A 5×4 → Bici Z2 75–90'
@@ -202,8 +202,8 @@ DESCRIPTION:[S9 · 30 nov – 6 dic · Fines de semana libres: sube el vo
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261202@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 TRANSP:TRANSPARENT
@@ -215,8 +215,8 @@ DESCRIPTION:[S9 · 30 nov – 6 dic · Fines de semana libres: sube el vo
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261203@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 TRANSP:TRANSPARENT
@@ -251,8 +251,8 @@ DESCRIPTION:[S9 · 30 nov – 6 dic · Fines de semana libres: sube el vo
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261204@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -280,8 +280,8 @@ DESCRIPTION:[S9 · 30 nov – 6 dic · Fines de semana libres: sube el vo
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261205@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261205T073000
 DTEND;TZID=America/Santiago:20261205T123000
 SUMMARY:[Por confirmar] Carbón + Manquehue a tu ritmo\, 12 kg
@@ -302,8 +302,8 @@ DESCRIPTION:[S9 · 30 nov – 6 dic · Fines de semana libres: sube el vo
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261206@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261206T090000
 DTEND;TZID=America/Santiago:20261206T111500
 SUMMARY:Bici larga en gimnasio 2 h + core
@@ -320,8 +320,8 @@ DESCRIPTION:[S9 · 30 nov – 6 dic · Fines de semana libres: sube el vo
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261207@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
@@ -347,36 +347,37 @@ DESCRIPTION:[S10 · 7–13 dic · Volumen alto · vuelve la bici a la cal
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261208@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261208T090000
 DTEND;TZID=America/Santiago:20261208T103000
 SUMMARY:Feriado · Fuerza A + bici Z2 en la tarde
 DESCRIPTION:[S10 · 7–13 dic · Volumen alto · vuelve la bici a la cal
- le]\n\nQUÉ CAMBIA: 4×4 en sentadilla con +2\,5 kg. RDL sube a 62\,5 kg
-  (el 1/12 hiciste 60×6 con RIR 2). Step-down sube de a poco porque se s
- altó dos veces. La bici de la tarde va en la calle con tu bici.\n\nCale
- ntamiento (8 min)\nBici 4 min RPE 3–4 · knee-to-wall 2×10/lado · 90
- /90 5/lado · monster walk 2×15 · talones 1×15\n\nMañana · Fuerza A
- \nOrden en el bloque C: primero el step-down (C2) y después la búlgara
-  (C1).\nA1 Sentadilla: 4×4 @ RIR 1–2 · 67\,5 kg (o +2\,5 kg sobre el
-  1/12)\nB1 RDL: 3×5 @ RIR 2 · 62\,5 kg\nB2 Dead bug: 3×8/lado · 10 k
- g\nC1 Búlgara: 3×6/pierna @ RIR 2 · 14 kg por mano (16 si el 12×8 se
-  siente fácil)\nC2 Step-down: 3×8/pierna · 30 cm + 4 kg\nD1 Gemelo 3
- ×8–10 · 100 kg · D2 Sóleo 3×15 · 30 kg · D3 Tibial 2×20 · E P
- allof 3×10 · 12\,5 kg\n\nTarde · Bici\n90 min Z2 en la calle con tu b
- ici\, sin carga. Incluye alguna subida larga a RPE 5 sentado (p. ej. un 
- tramo de cerro o camino con pendiente suave).\n\nTobillo: cuándo parar\
- nReduce si el dolor llega a 3/10\, sube durante la serie\, dura >24 h o 
- hay rigidez matinal >30–45 min.\nDetén y consulta si hay dolor sobre 
- la sindesmosis o la placa\, inestabilidad\, hinchazón\, hormigueo\, blo
- queo o Aquiles que empeora.\n\nPlan y registro: https://claude.ai/artifa
- ct/JQ7wdtrhS6DH1xJ1UNpgNG
+ le]\n\nQUÉ CAMBIA: 4×4 en sentadilla con +2\,5 kg. RDL 62\,5 kg. Prime
+ ra salida en la calle: 60 min (los tramos se alargan de a poco hasta el 
+ 20/12).\n\nCalentamiento (8 min)\nBici 4 min RPE 3–4 · knee-to-wall 2
+ ×10/lado · 90/90 5/lado · monster walk 2×15 · talones 1×15\n\nMañ
+ ana · Fuerza A\nOrden en el bloque C: primero el step-down (C2) y despu
+ és la búlgara (C1).\nA1 Sentadilla: 4×4 @ RIR 1–2 · 67\,5 kg (o +2
+ \,5 kg sobre el 1/12)\nB1 RDL: 3×5 @ RIR 2 · 62\,5 kg\nB2 Dead bug: 3
+ ×8/lado · 10 kg\nC1 Búlgara: 3×6/pierna @ RIR 2 · 14 kg por mano (1
+ 6 si el 12×8 se siente fácil)\nC2 Step-down: 3×8/pierna · 30 cm + 4 
+ kg\nD1 Gemelo 3×8–10 · 100 kg · D2 Sóleo 3×15 · 30 kg · D3 Tibi
+ al 2×20 · E Pallof 3×10 · 12\,5 kg\n\nTarde · Bici en la calle (60 
+ min)\nBici en la calle: Z2 (RPE 3–4\, FC 125–145)\, cadencia 80–90
+ . Revisa frenos\, cambios y presión antes de salir. Casco\, luces\, agu
+ a\, bomba y parche. Primera salida sola con tu bici: plano y alguna subi
+ da suave a RPE 5 sentado.\n\nTobillo: cuándo parar\nReduce si el dolor 
+ llega a 3/10\, sube durante la serie\, dura >24 h o hay rigidez matinal 
+ >30–45 min.\nDetén y consulta si hay dolor sobre la sindesmosis o la 
+ placa\, inestabilidad\, hinchazón\, hormigueo\, bloqueo o Aquiles que e
+ mpeora.\n\nPlan y registro: https://claude.ai/artifact/JQ7wdtrhS6DH1xJ1U
+ NpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261209@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261209T090000
 DTEND;TZID=America/Santiago:20261209T104000
 SUMMARY:Cardio · Umbral 3×15' + caminadora 13 %
@@ -390,8 +391,8 @@ DESCRIPTION:[S10 · 7–13 dic · Volumen alto · vuelve la bici a la cal
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261210@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261210T090000
 DTEND;TZID=America/Santiago:20261210T104000
 SUMMARY:Cardio fuerte · Cambios de ritmo + caminadora
@@ -408,74 +409,83 @@ DESCRIPTION:[S10 · 7–13 dic · Volumen alto · vuelve la bici a la cal
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261211@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261211T090000
 DTEND;TZID=America/Santiago:20261211T102000
-SUMMARY:Fuerza B · Circuito ×4 con 12 kg (rápido)
+SUMMARY:Fuerza B · Circuito ×4 con 12 kg (rápido) · Calle: bici 45'
 DESCRIPTION:[S10 · 7–13 dic · Volumen alto · vuelve la bici a la cal
- le]\n\nQUÉ CAMBIA: Mismo circuito con 60 s entre vueltas (antes 90 s).\
- n\nCalentamiento (8 min)\nBici 4 min RPE 3–4 · knee-to-wall 2×10/lad
- o · 90/90 5/lado · monster walk 2×15 · talones 1×15 · talón unila
- teral 2×10 · equilibrio 2×20 s/pierna\n\nCircuito con mochila 12 kg 
- ×4 (60 s entre vueltas)\nStep-up 45 cm 12/pierna → RDL a una pierna 1
- 4 kg 10/pierna → carry 16–18 kg 40 m/lado → talón unilateral 15/p
- ierna → plancha lateral 45 s/lado\n\nSin mochila\nPrensa 3×15 · 115 
- kg · remo 3×12 · 50 kg + jalón 3×10 · 45 kg · eversión/inversió
- n 2×15 · equilibrio 3×45 s\n\nPlan y registro: https://claude.ai/arti
- fact/JQ7wdtrhS6DH1xJ1UNpgNG
+ le]\n\nQUÉ CAMBIA: Mismo circuito con 60 s entre vueltas (antes 90 s). 
+ Se suma una salida corta en la calle (45 min) para seguir conociendo la 
+ bici.\n\nCalentamiento (8 min)\nBici 4 min RPE 3–4 · knee-to-wall 2×
+ 10/lado · 90/90 5/lado · monster walk 2×15 · talones 1×15 · talón
+  unilateral 2×10 · equilibrio 2×20 s/pierna\n\nCircuito con mochila 1
+ 2 kg ×4 (60 s entre vueltas)\nStep-up 45 cm 12/pierna → RDL a una pie
+ rna 14 kg 10/pierna → carry 16–18 kg 40 m/lado → talón unilateral
+  15/pierna → plancha lateral 45 s/lado\n\nSin mochila\nPrensa 3×15 ·
+  115 kg · remo 3×12 · 50 kg + jalón 3×10 · 45 kg · eversión/inve
+ rsión 2×15 · equilibrio 3×45 s\n\nTarde · Bici en la calle (45 min)
+ \nBici en la calle: Z2 (RPE 3–4\, FC 125–145)\, cadencia 80–90. Re
+ visa frenos\, cambios y presión antes de salir. Casco\, luces\, agua\, 
+ bomba y parche. Plano.\n\nPlan y registro: https://claude.ai/artifact/JQ
+ 7wdtrhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261212@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
-DTSTART;TZID=America/Santiago:20261212T073000
-DTEND;TZID=America/Santiago:20261212T113000
-SUMMARY:[Por confirmar] Bici larga 4 h\, Cajón del Maipo
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
+DTSTART;TZID=America/Santiago:20261212T090000
+DTEND;TZID=America/Santiago:20261212T100000
+SUMMARY:Gimnasio: subida con mochila 45' + tobillo · Calle: bici 1 h 30
 DESCRIPTION:[S10 · 7–13 dic · Volumen alto · vuelve la bici a la cal
- le]\n\nQUÉ CAMBIA: Primera salida larga con tu bici\, SIN carga (aún n
- o hay parrilla ni alforjas). Por confirmar.\n\nSesión\nRuta sugerida: P
- uente Alto → San José de Maipo → San Gabriel y unos km de ripio\, v
- uelta por el mismo camino (≈75–80 km\, ≈1.000–1.300 m D+ estimad
- o\; mide con GPS).\nZ2 con subidas a RPE 5–6\, sentado a 60–70 rpm. 
- Paradas cada 60–90 min\, 60–90 g de carbohidrato por hora\, 500–75
- 0 ml de agua por hora. Sal temprano por el calor.\nUn día típico de la
-  Carretera son 45–75 km con 700–1.500 m D+ en ripio.\nAnota: km\, D+
- \, tiempo en movimiento\, sillín\, manos\, rodillas\, Aquiles.\n\nSin a
- lforjas: lleva lo básico en una mochila liviana (agua extra\, comida\, 
- cámara\, bomba\, cortaviento)\, máximo 3–4 kg.\n\nSI NO SE HACE LA S
- ALIDA (gimnasio): Bici estática 2 h 30: Z2 con 4×15 min a RPE 6 sentad
- o a 60–70 rpm + 30 min caminadora al 12 % con 12 kg.\n\nPlan y registr
- o: https://claude.ai/artifact/JQ7wdtrhS6DH1xJ1UNpgNG
+ le]\n\nQUÉ CAMBIA: Las salidas largas pasan al 21/12 en adelante. Hoy g
+ imnasio + la salida en bici más larga hasta ahora (1 h 30)\, sin carga.
+ \n\nGimnasio\nCaminadora 25 min al 12 % con 12 kg\, sin barras\, RPE 5
+ –6 → escaladora 20 min con 10 kg\, RPE 5–6.\n\nRutina de tobillo (
+ 12 min\, no se salta nunca)\n· Knee-to-wall 2×10/lado (anota cm: izq o
+ perado / der)\n· Talón unilateral 2×15/pierna (2 s por rep)\n· Tibia
+ l anterior en pared 2×20\n· Eversión/inversión: polea baja con tobil
+ lera o banda 2×15/lado\n· Equilibrio monopodal ojos cerrados 2×45 s/p
+ ierna\n· 90/90 de cadera 5/lado\n\nCalle · Bici 1 h 30\nBici en la cal
+ le: Z2 (RPE 3–4\, FC 125–145)\, cadencia 80–90. Revisa frenos\, ca
+ mbios y presión antes de salir. Casco\, luces\, agua\, bomba y parche. 
+ Incluye una subida de 15–20 min a RPE 5–6 sentado (60–70 rpm)\, co
+ mo un portezuelo de la Carretera.\n\nPlan y registro: https://claude.ai/
+ artifact/JQ7wdtrhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261213@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
-DTSTART;TZID=America/Santiago:20261213T070000
-DTEND;TZID=America/Santiago:20261213T140000
-SUMMARY:[Por confirmar] Trekking ~1.200 m D+ con 12 kg
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
+DTSTART;TZID=America/Santiago:20261213T090000
+DTEND;TZID=America/Santiago:20261213T101000
+SUMMARY:Gimnasio: Z2 + core + tobillo · Calle: bici 1 h
 DESCRIPTION:[S10 · 7–13 dic · Volumen alto · vuelve la bici a la cal
- le]\n\nQUÉ CAMBIA: Trekking con las piernas cargadas de bici\, como Las
-  Horquetas después de pedalear desde Coyhaique. Por confirmar.\n\nSesi
- ón\nOpción A: Cerro Provincia hasta completar ~1.200 m de desnivel y v
- uelta por el mismo sendero (no a cumbre).\nOpción B: Carbón + Manquehu
- e con 12 kg y comparar con los tiempos del 5/12.\nSal muy temprano\, 3 L
-  de agua mínimo\, bastones.\nSi ayer la bici te dejó dolor articular o
-  tendinoso (no muscular)\, haz solo la opción B hasta el Carbón.\n\nSI
-  NO SE HACE LA SALIDA (gimnasio): Escaladora 60 min con 12 kg (bloques d
- e 15 min con 3 min suaves) + caminadora 45 min al 12 % con 12 kg + step-
- down 3×10/pierna + 20 min bici Z2. (Escaladora: pie completo en el esca
- lón\, sin barras.)\n\nPlan y registro: https://claude.ai/artifact/JQ7wd
- trhS6DH1xJ1UNpgNG
+ le]\n\nQUÉ CAMBIA: Domingo de volumen suave: nada de intensidad\, piern
+ as listas para la semana pico.\n\nGimnasio\nEscaladora 40 min SIN mochil
+ a a Z2 (RPE 3–4)\, pie completo en el escalón\, sin barras.\n\nRutina
+  de tobillo (12 min\, no se salta nunca)\n· Knee-to-wall 2×10/lado (an
+ ota cm: izq operado / der)\n· Talón unilateral 2×15/pierna (2 s por r
+ ep)\n· Tibial anterior en pared 2×20\n· Eversión/inversión: polea b
+ aja con tobillera o banda 2×15/lado\n· Equilibrio monopodal ojos cerra
+ dos 2×45 s/pierna\n· 90/90 de cadera 5/lado\n\nCore (10 min)\n· Planc
+ ha frontal 3×45 s\n· Plancha lateral 2×40 s/lado\n· Dead bug 2×10/l
+ ado (sin carga o 4 kg)\n\nCalle · Bici 1 h\nBici en la calle: Z2 (RPE 3
+ –4\, FC 125–145)\, cadencia 80–90. Revisa frenos\, cambios y presi
+ ón antes de salir. Casco\, luces\, agua\, bomba y parche. Plano\, suave
+ .\n\nSI NO SE HACE LA SALIDA (gimnasio): Escaladora 60 min con 12 kg (bl
+ oques de 15 min con 3 min suaves) + caminadora 45 min al 12 % con 12 kg 
+ + step-down 3×10/pierna + 20 min bici Z2. (Escaladora: pie completo en 
+ el escalón\, sin barras.)\n\nPlan y registro: https://claude.ai/artifac
+ t/JQ7wdtrhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261214@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261214T090000
-DTEND;TZID=America/Santiago:20261214T103000
-SUMMARY:Bici Z2 60' en la calle + TEST 3 de tobillo
+DTEND;TZID=America/Santiago:20261214T101500
+SUMMARY:TEST 3 de tobillo + core (gym) · Calle: bici Z2 1 h 15
 DESCRIPTION:[S11 · 14–20 dic · Semana pico: ensayo de expedición]\n\
  nQUÉ CAMBIA: Lunes más corto después del bloque\, con los tests de to
  billo. Fecha límite sugerida para tener parrilla\, alforjas y sillín n
@@ -483,17 +493,17 @@ DESCRIPTION:[S11 · 14–20 dic · Semana pico: ensayo de expedición]\n\
  nTEST 3 de tobillo (antes de la bici)\n1. Knee-to-wall ambos lados (cm).
   Referencia 30/10: izq 10 · der 8.\n2. Talón unilateral 2 s por rep ha
  sta fallo técnico. Asimetría >20 % = a corregir.\n3. Equilibrio monopo
- dal ojos cerrados (s).\n\nSesión\n60 min bici Z2 con tu bici. Si la par
- rilla y las alforjas ya están instaladas\, hazlo con 8–10 kg cargados
-  para probar estabilidad y anclajes.\n\nCore (10 min)\n· Plancha fronta
- l 3×45 s\n· Plancha lateral 2×40 s/lado\n· Dead bug 2×10/lado (sin 
- carga o 4 kg)\n\nPlan y registro: https://claude.ai/artifact/JQ7wdtrhS6D
- H1xJ1UNpgNG
+ dal ojos cerrados (s).\n\nSesión\n1 h 15 bici Z2 en la calle con tu bic
+ i. Si la parrilla y las alforjas ya están instaladas\, hazlo con 8–10
+  kg cargados para probar estabilidad y anclajes.\n\nCore (10 min)\n· Pl
+ ancha frontal 3×45 s\n· Plancha lateral 2×40 s/lado\n· Dead bug 2×1
+ 0/lado (sin carga o 4 kg)\n\nPlan y registro: https://claude.ai/artifact
+ /JQ7wdtrhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261215@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261215T090000
 DTEND;TZID=America/Santiago:20261215T104000
 SUMMARY:Fuerza A · Semana pico + TEST 3 + 20' Z2
@@ -515,8 +525,8 @@ DESCRIPTION:[S11 · 14–20 dic · Semana pico: ensayo de expedición]\n\
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261216@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261216T090000
 DTEND;TZID=America/Santiago:20261216T102000
 SUMMARY:Cardio · VO₂max 7×3'
@@ -530,8 +540,8 @@ DESCRIPTION:[S11 · 14–20 dic · Semana pico: ensayo de expedición]\n\
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261217@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261217T090000
 DTEND;TZID=America/Santiago:20261217T104500
 SUMMARY:Cardio fuerte · Ensayo de mochila real 14 kg
@@ -548,135 +558,160 @@ DESCRIPTION:[S11 · 14–20 dic · Semana pico: ensayo de expedición]\n\
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261218@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261218T090000
 DTEND;TZID=America/Santiago:20261218T100000
-SUMMARY:Fuerza B ligera · tren superior + tobillo
+SUMMARY:Fuerza B ligera · tren superior + tobillo · Calle: bici 60'
 DESCRIPTION:[S11 · 14–20 dic · Semana pico: ensayo de expedición]\n\
  nQUÉ CAMBIA: Sin piernas pesadas: mañana empieza el bloque de fin de s
- emana.\n\nCalentamiento (8 min)\nBici 4 min RPE 3–4 · knee-to-wall 2
- ×10/lado · 90/90 5/lado · monster walk 2×15 · talones 1×15 · tal
- ón unilateral 2×10 · equilibrio 2×20 s/pierna\n\nSesión\nRemo 3×12
-  · 50 kg · jalón 3×10 · 45 kg · press de hombro con mancuernas 2×
- 10 · carry 3×40 m/lado · 16 kg · talón unilateral 3×15 · eversió
- n/inversión 2×15 · equilibrio 3×45 s · plancha lateral 3×45 s\n\nT
- arde: si el bikepacking está confirmado\, arma la bici con TODO el equi
- po del viaje. Sin parrilla/alforjas instaladas al 18/12 → el sábado v
- a la alternativa sin carga.\n\nPlan y registro: https://claude.ai/artifa
- ct/JQ7wdtrhS6DH1xJ1UNpgNG
+ emana. Se suma una salida corta en la calle (60 min) para seguir conocie
+ ndo la bici.\n\nCalentamiento (8 min)\nBici 4 min RPE 3–4 · knee-to-w
+ all 2×10/lado · 90/90 5/lado · monster walk 2×15 · talones 1×15 ·
+  talón unilateral 2×10 · equilibrio 2×20 s/pierna\n\nSesión\nRemo 3
+ ×12 · 50 kg · jalón 3×10 · 45 kg · press de hombro con mancuernas
+  2×10 · carry 3×40 m/lado · 16 kg · talón unilateral 3×15 · ever
+ sión/inversión 2×15 · equilibrio 3×45 s · plancha lateral 3×45 s\
+ n\nTarde: si el bikepacking está confirmado\, arma la bici con TODO el 
+ equipo del viaje. Sin parrilla/alforjas instaladas al 18/12 → el sába
+ do va la alternativa sin carga.\n\nTarde · Bici en la calle (60 min)\nB
+ ici en la calle: Z2 (RPE 3–4\, FC 125–145)\, cadencia 80–90. Revis
+ a frenos\, cambios y presión antes de salir. Casco\, luces\, agua\, bom
+ ba y parche. Plano.\n\nPlan y registro: https://claude.ai/artifact/JQ7wd
+ trhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261219@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
-DTSTART;TZID=America/Santiago:20261219T070000
-DTEND;TZID=America/Santiago:20261219T140000
-SUMMARY:[Por confirmar] Bikepacking día 1\, Cajón del Maipo
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
+DTSTART;TZID=America/Santiago:20261219T090000
+DTEND;TZID=America/Santiago:20261219T110000
+SUMMARY:Gimnasio: subida con mochila 40' · Calle: bici 2 h (con carga si
+  hay equipo)
 DESCRIPTION:[S11 · 14–20 dic · Semana pico: ensayo de expedición]\n\
- nQUÉ CAMBIA: Ensayo general del viaje: todo el equipo\, día largo con 
- desnivel y ripio\, noche en carpa. Depende de que lleguen las alforjas. 
- Por confirmar.\n\nSesión\nPuente Alto → San José de Maipo → San Ga
- briel → Baños Morales/Lo Valdés (≈70–80 km\, ≈1.300–1.500 m 
- D+ estimado\, últimos km de ripio). Si vas lento\, quédate en un campi
- ng antes (San Alfonso o El Volcán).\nAntes de ir: confirma camping y pr
- ecio (pendiente de verificar).\nCocina con tu sistema\, arma la carpa\, 
- anota qué sobra y qué falta. Regla: nada se estrena en el viaje.\n\nSI
-  NO SE HACE LA SALIDA (gimnasio): Sin alforjas: bici larga 4–5 h sin c
- arga por la misma ruta\, ida y vuelta. Sin bici: bici estática 3 h Z2 c
- on 4×15 min a RPE 6 + core.\n\nPlan y registro: https://claude.ai/artif
- act/JQ7wdtrhS6DH1xJ1UNpgNG
+ nQUÉ CAMBIA: El bikepacking pasa del 19–20/12 a la semana del 21/12. 
+ Hoy la salida más larga antes del bloque: 2 h. Si la parrilla y las alf
+ orjas ya están\, con 8–10 kg.\n\nGimnasio\nCaminadora 20 min al 12 % 
+ con 12 kg → escaladora 20 min con 10 kg\, RPE 5–6\, sin barras.\n\nC
+ alle · Bici 2 h\nBici en la calle: Z2 (RPE 3–4\, FC 125–145)\, cade
+ ncia 80–90. Revisa frenos\, cambios y presión antes de salir. Casco\,
+  luces\, agua\, bomba y parche. Con 8–10 kg en alforjas si ya están i
+ nstaladas (prueba anclajes a los 15 min). Incluye 2 subidas de 15–20 m
+ in a RPE 5–6 sentado.\n\nSi aparece dolor articular o tendinoso\, cort
+ a la salida y vuelve.\n\nSI NO SE HACE LA SALIDA (gimnasio): Sin alforja
+ s: bici larga 4–5 h sin carga por la misma ruta\, ida y vuelta. Sin bi
+ ci: bici estática 3 h Z2 con 4×15 min a RPE 6 + core.\n\nPlan y regist
+ ro: https://claude.ai/artifact/JQ7wdtrhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261220@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
-DTSTART;TZID=America/Santiago:20261220T073000
-DTEND;TZID=America/Santiago:20261220T143000
-SUMMARY:[Por confirmar] Bikepacking día 2: trekking + vuelta
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
+DTSTART;TZID=America/Santiago:20261220T090000
+DTEND;TZID=America/Santiago:20261220T100000
+SUMMARY:Gimnasio: tobillo + core + Z2 30' · Calle: bici 1 h suave
 DESCRIPTION:[S11 · 14–20 dic · Semana pico: ensayo de expedición]\n\
- nQUÉ CAMBIA: Bici + trekking el mismo fin de semana\, como en Pumalín 
- o Queulat. Por confirmar.\n\nSesión\nOpción: Monumento Natural El Mora
- do (laguna y glaciar\, ≈600–700 m D+\, mochila de día). Verifica en
-  pasesparques.cl si requiere reserva y la hora de cierre del ingreso. No
-  dejes las bicis sin candado ni a la vista.\nVuelta en bici a Santiago (
- ≈70–80 km casi todo en bajada\; ojo con el frenado cargado).\n\nSI N
- O SE HACE LA SALIDA (gimnasio): Escaladora 45 min con 12 kg + 45 min bic
- i Z2. (Escaladora: pie completo en el escalón\, sin barras.)\n\nPlan y 
- registro: https://claude.ai/artifact/JQ7wdtrhS6DH1xJ1UNpgNG
+ nQUÉ CAMBIA: Domingo suave antes del bloque de salidas largas.\n\nGimna
+ sio\nBici de spinning 30 min Z2.\n\nRutina de tobillo (12 min\, no se sa
+ lta nunca)\n· Knee-to-wall 2×10/lado (anota cm: izq operado / der)\n·
+  Talón unilateral 2×15/pierna (2 s por rep)\n· Tibial anterior en par
+ ed 2×20\n· Eversión/inversión: polea baja con tobillera o banda 2×1
+ 5/lado\n· Equilibrio monopodal ojos cerrados 2×45 s/pierna\n· 90/90 d
+ e cadera 5/lado\n\nCore (10 min)\n· Plancha frontal 3×45 s\n· Plancha
+  lateral 2×40 s/lado\n· Dead bug 2×10/lado (sin carga o 4 kg)\n\nCall
+ e · Bici 1 h\nSuave\, plano. Deja la bici lista para mañana: frenos\, 
+ cadena lubricada\, pernos de parrilla\, presión.\n\nSI NO SE HACE LA SA
+ LIDA (gimnasio): Escaladora 45 min con 12 kg + 45 min bici Z2. (Escalado
+ ra: pie completo en el escalón\, sin barras.)\n\nPlan y registro: https
+ ://claude.ai/artifact/JQ7wdtrhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261221@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-TRANSP:TRANSPARENT
-SUMMARY:Recuperación · tobillo + bici suave + mecánica
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
+DTSTART;TZID=America/Santiago:20261221T073000
+DTEND;TZID=America/Santiago:20261221T113000
+SUMMARY:[Por confirmar] Bici larga 4 h cargada\, Cajón del Maipo
 DESCRIPTION:[S12 · 21–27 dic · Pre-salida: intensidad completa\, −4
- 0 % volumen]\n\nQUÉ CAMBIA: Empieza la pre-salida: misma intensidad\, ~
- 40 % menos volumen.\n\nRutina de tobillo (12 min\, no se salta nunca)\n
- · Knee-to-wall 2×10/lado (anota cm: izq operado / der)\n· Talón unil
- ateral 2×15/pierna (2 s por rep)\n· Tibial anterior en pared 2×20\n·
-  Eversión/inversión: polea baja con tobillera o banda 2×15/lado\n· E
- quilibrio monopodal ojos cerrados 2×45 s/pierna\n· 90/90 de cadera 5/l
- ado\n\nSesión\n45 min bici Z1–Z2 suave con tu bici.\nRevisa la bici: 
- frenos\, cadena\, pernos de parrilla\, pastillas. Lo que falló el finde
-  se arregla hoy.\n\nPlan y registro: https://claude.ai/artifact/JQ7wdtrh
- S6DH1xJ1UNpgNG
+ 0 % volumen]\n\nQUÉ CAMBIA: Empiezan las salidas largas. Primera salida
+  larga con la bici como irá al viaje (10–15 kg en alforjas si el equi
+ po llegó). Por confirmar. Opción: hacerlo bikepacking con noche en car
+ pa (21–22/12)\; en ese caso la Fuerza A del 22 se elimina.\n\nSesión\
+ nPuente Alto → San José de Maipo → San Gabriel y unos km de ripio\,
+  vuelta por el mismo camino (≈75–80 km\, ≈1.000–1.300 m D+ estim
+ ado\; mide con GPS).\nZ2 con subidas a RPE 5–6\, sentado a 60–70 rpm
+ . Paradas cada 60–90 min\, 60–90 g de carbohidrato por hora\, 500–
+ 750 ml de agua por hora. Sal temprano por el calor.\nUn día típico de 
+ la Carretera son 45–75 km con 700–1.500 m D+ en ripio.\n\nSi se hace
+  bikepacking (21–22/12)\nSeguir hasta Baños Morales/Lo Valdés o camp
+ ing en San Alfonso/El Volcán (confirmar camping y precio antes). Arma l
+ a carpa\, cocina\, anota qué sobra y qué falta. Vuelta el 22 en la ma
+ ñana.\n\nSI NO SE HACE LA SALIDA (gimnasio): Gimnasio: bici estática 2
+  h 30 Z2 con 4×15 min a RPE 6 sentado a 60–70 rpm + 30 min caminadora
+  al 12 % con 12 kg.\n\nPlan y registro: https://claude.ai/artifact/JQ7wd
+ trhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261222@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261222T090000
 DTEND;TZID=America/Santiago:20261222T095500
 SUMMARY:Fuerza A · pre-salida
 DESCRIPTION:[S12 · 21–27 dic · Pre-salida: intensidad completa\, −4
- 0 % volumen]\n\nQUÉ CAMBIA: Mismas cargas\, menos series. Step-down liv
- iano: en 6 días bajas de Cochamó.\n\nCalentamiento (8 min)\nBici 4 min
-  RPE 3–4 · knee-to-wall 2×10/lado · 90/90 5/lado · monster walk 2
- ×15 · talones 1×15\n\nSesión\nA1 Sentadilla: 3×4 @ RIR 2 · 70 kg (
- carga del 15/12)\nB1 RDL: 2×5 @ RIR 2 · 65 kg\nC1 Búlgara: 2×6/piern
- a · 16 kg\nC2 Step-down: 2×6/pierna · peso corporal\nD1 Gemelo 2×10 
- · D2 Sóleo 2×15 · D3 Tibial 2×20 · E Pallof 2×10\n\nPlan y regist
- ro: https://claude.ai/artifact/JQ7wdtrhS6DH1xJ1UNpgNG
+ 0 % volumen]\n\nQUÉ CAMBIA: Mismas cargas\, menos series. Si el 21–22
+  fue bikepacking\, esta sesión se elimina (no se recupera).\n\nCalentam
+ iento (8 min)\nBici 4 min RPE 3–4 · knee-to-wall 2×10/lado · 90/90 
+ 5/lado · monster walk 2×15 · talones 1×15\n\nSesión\nA1 Sentadilla:
+  3×4 @ RIR 2 · 70 kg (carga del 15/12)\nB1 RDL: 2×5 @ RIR 2 · 65 kg\
+ nC1 Búlgara: 2×6/pierna · 16 kg\nC2 Step-down: 2×6/pierna · peso co
+ rporal\nD1 Gemelo 2×10 · D2 Sóleo 2×15 · D3 Tibial 2×20 · E Pallo
+ f 2×10\n\nPlan y registro: https://claude.ai/artifact/JQ7wdtrhS6DH1xJ1U
+ NpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261223@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
-DTSTART;TZID=America/Santiago:20261223T090000
-DTEND;TZID=America/Santiago:20261223T095000
-SUMMARY:Cardio · VO₂max abridor 4×3'
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
+DTSTART;TZID=America/Santiago:20261223T070000
+DTEND;TZID=America/Santiago:20261223T130000
+SUMMARY:[Por confirmar] Trekking cerro ~1.000 m D+ con 12 kg
 DESCRIPTION:[S12 · 21–27 dic · Pre-salida: intensidad completa\, −4
- 0 % volumen]\n\nQUÉ CAMBIA: Intensidad completa\, volumen bajo.\n\nSesi
- ón\n12 min calentamiento → 4×3 min a RPE 9\, rec 3 min → 10 min Z2
- .\n\nRecordatorio: confirma el día de despacho de las bicis a Puerto Mo
- ntt (llegan al alojamiento del 02/01).\n\nPlan y registro: https://claud
- e.ai/artifact/JQ7wdtrhS6DH1xJ1UNpgNG
+ 0 % volumen]\n\nQUÉ CAMBIA: Último estímulo largo de subida con mochi
+ la\, 5 días antes de Cochamó: desnivel moderado\, sin llegar al agotam
+ iento. Por confirmar.\n\nSesión\nOpción A: Carbón + Manquehue con 12 
+ kg (compara con tus tiempos anteriores).\nOpción B: Cerro Provincia has
+ ta ~1.000 m de desnivel y vuelta (no a cumbre).\nBastones\, 3 L de agua\
+ , sal temprano. Baja controlado: es el gesto que más carga el tobillo o
+ perado.\nUsa el calzado y la mochila de Cochamó.\n\nSI NO SE HACE LA SA
+ LIDA (gimnasio): Gimnasio: escaladora 45 min con 12 kg (bloques de 15 mi
+ n) + caminadora 30 min al 12 % con 12 kg + step-down 2×8/pierna.\n\nPla
+ n y registro: https://claude.ai/artifact/JQ7wdtrhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261224@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261224T090000
-DTEND;TZID=America/Santiago:20261224T101500
-SUMMARY:Caminadora suave con 8 kg + tobillo
+DTEND;TZID=America/Santiago:20261224T103000
+SUMMARY:Bici Z2 1 h 15 cargada + tobillo
 DESCRIPTION:[S12 · 21–27 dic · Pre-salida: intensidad completa\, −4
- 0 % volumen]\n\nQUÉ CAMBIA: Último estímulo de mochila\, suave.\n\nSe
- sión\n60 min caminadora al 8–10 % con 8 kg\, Z2.\n\nRutina de tobillo
-  (12 min\, no se salta nunca)\n· Knee-to-wall 2×10/lado (anota cm: izq
-  operado / der)\n· Talón unilateral 2×15/pierna (2 s por rep)\n· Tib
- ial anterior en pared 2×20\n· Eversión/inversión: polea baja con tob
- illera o banda 2×15/lado\n· Equilibrio monopodal ojos cerrados 2×45 s
- /pierna\n· 90/90 de cadera 5/lado\n\nPlan y registro: https://claude.ai
- /artifact/JQ7wdtrhS6DH1xJ1UNpgNG
+ 0 % volumen]\n\nQUÉ CAMBIA: Soltar piernas después del cerro y última
+  prueba de la bici cargada antes de despacharla.\n\nCalle · Bici 1 h 15
+ \nBici en la calle: Z2 (RPE 3–4\, FC 125–145)\, cadencia 80–90. Re
+ visa frenos\, cambios y presión antes de salir. Casco\, luces\, agua\, 
+ bomba y parche. Con la carga del viaje si el equipo está. Plano.\n\nRut
+ ina de tobillo (12 min\, no se salta nunca)\n· Knee-to-wall 2×10/lado 
+ (anota cm: izq operado / der)\n· Talón unilateral 2×15/pierna (2 s po
+ r rep)\n· Tibial anterior en pared 2×20\n· Eversión/inversión: pole
+ a baja con tobillera o banda 2×15/lado\n· Equilibrio monopodal ojos ce
+ rrados 2×45 s/pierna\n· 90/90 de cadera 5/lado\n\nPlan y registro: htt
+ ps://claude.ai/artifact/JQ7wdtrhS6DH1xJ1UNpgNG
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261225@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -692,8 +727,8 @@ DESCRIPTION:[S12 · 21–27 dic · Pre-salida: intensidad completa\, −4
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261226@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -707,8 +742,8 @@ DESCRIPTION:[S12 · 21–27 dic · Pre-salida: intensidad completa\, −4
 END:VEVENT
 BEGIN:VEVENT
 UID:benja-plan-20261227@rumbo-al-sur
-DTSTAMP:20261207T164920Z
-LAST-MODIFIED:20261207T164920Z
+DTSTAMP:20261207T165515Z
+LAST-MODIFIED:20261207T165515Z
 DTSTART;TZID=America/Santiago:20261227T194500
 DTEND;TZID=America/Santiago:20261227T211500
 SUMMARY:Viaje · bus 19:45 a Puerto Montt
