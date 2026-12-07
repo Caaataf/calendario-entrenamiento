@@ -1,0 +1,452 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Plan Cata Rumbo al sur//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Entrenamiento Cata
+X-WR-TIMEZONE:America/Santiago
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Santiago
+BEGIN:STANDARD
+DTSTART:19700405T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0400
+RRULE:FREQ=YEARLY;BYMONTH=4;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700906T000000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0300
+RRULE:FREQ=YEARLY;BYMONTH=9;BYDAY=1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cata-plan-20261207@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261207T090000
+DTEND;TZID=America/Santiago:20261207T101500
+SUMMARY:Bici Z2 45' en el gimnasio + cadera + paseo de reconocimiento
+DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
+ n\nQUÉ CAMBIA: El plan nuevo parte hoy: gimnasio de lunes a viernes\, y
+  la bici real entra de a poco. En la tarde\, primer paseo con Benja para
+  conocer tu bici.\n\nGimnasio\nBici estática 45 min Z2: RPE 3–4 (fras
+ es completas)\, FC 125–150 ppm\, cadencia 85–95.\n\nRutina de cadera
+  (10 min\, no se salta)\n· 90/90 de cadera 5/lado\n· Estiramiento de f
+ lexor de cadera en rodilla 2×40 s/lado\n· Puente de glúteo a una pier
+ na 2×12/lado\n· Almeja con banda 2×15/lado\n· Paso lateral con banda
+  2×15/lado\n· Plancha lateral 2×30 s/lado\n\nTarde · Paseo de recono
+ cimiento con Benja\n45–60 min en Z1–Z2 por calles tranquilas o ciclo
+ vía. Prueba los cambios (todos\, subiendo y bajando)\, frena fuerte una
+  vez en plano\, sube una pendiente corta sentada y parada.\n\nAntes de s
+ alir con la bici (5 min)\nFrenos (que muerdan sin llegar al puño)\, cam
+ bios en todos los piñones\, presión 30–35 psi\, altura de sillín (p
+ edal abajo: rodilla casi estirada). Casco\, luces\, agua\, cámara y bom
+ ba.\nTu Orión: anota si el piñón trasero salta con la cadena nueva (e
+ l taller lo dejó como pendiente) y si los frenos traseros frenan parejo
+ .\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261208@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261208T090000
+DTEND;TZID=America/Santiago:20261208T101500
+SUMMARY:Feriado · Fuerza A + bici en la calle 60'
+DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
+ n\nQUÉ CAMBIA: Primera Fuerza A del plan nuevo: los pesos son de partid
+ a. Si todas las series quedan con RIR 3 o más\, anótalo y subo las car
+ gas desde la próxima. Feriado: revisa el horario del gimnasio.\n\nCalen
+ tamiento (8 min)\nBici 4 min RPE 3–4 · 90/90 5/lado · paso lateral c
+ on banda 2×15 · puente de glúteo 1×15 · sentadilla sin peso 1×10\n
+ \nMañana · Fuerza A\nA1 Sentadilla: 4×6 @ RIR 2 · 40 kg (barra + 10 
+ por lado)\nB1 Peso muerto rumano (RDL): 3×8 @ RIR 2 · 40 kg\nB2 Dead b
+ ug: 3×8/lado · sin peso o 2 kg\nC1 Step-down: 3×8/pierna · cajón 20
+  cm\, peso corporal (bajada en 3 s)\nC2 Búlgara: 3×8/pierna @ RIR 2 ·
+  8 kg por mano\nD1 Hip thrust: 3×10 @ RIR 2 · 50 kg\nD2 Gemelo de pie:
+  3×12 · 40 kg · D3 Pallof: 3×10/lado · 7\,5 kg\n\nTarde · Bici en 
+ la calle\n60 min Z2 con tu bici\, sin carga. Incluye 2–3 subidas corta
+ s a RPE 5\, sentada y con cambio liviano (cadencia 70–80).\n\nCuándo 
+ parar\nDolor muscular (agujetas) = normal\, se entrena igual.\nReduce si
+  la cadera o las rodillas duelen 3/10 o más\, si el dolor sube durante 
+ la serie o dura más de 24 h.\nDetén y avisa si hay dolor articular agu
+ do\, hinchazón\, hormigueo o una rodilla que se traba.\n\nPlan y regist
+ ro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261209@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261209T090000
+DTEND;TZID=America/Santiago:20261209T101500
+SUMMARY:Cardio · Umbral 3×8' + caminadora 10 % con 6 kg
+DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
+ n\nQUÉ CAMBIA: Primera sesión de umbral: aprende a sostener RPE 7 sin 
+ pasarte.\n\nSesión\nBici estática: 12 min calentamiento → 3×8 min a
+  RPE 7 (3–5 palabras\, FC ~165–180)\, recuperación 4 min suave → 
+ transición → 20 min caminadora al 10 % con mochila de 6 kg\, 4\,5–5
+  km/h\, sin barras → 5 min plano.\n\nUmbral = un esfuerzo que podrías
+  sostener ~40 min. Si en la tercera repetición no llegas a RPE 7 sin su
+ bir a 8–9\, baja la resistencia.\n\nPlan y registro: https://claude.ai
+ /artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261210@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261210T090000
+DTEND;TZID=America/Santiago:20261210T101000
+SUMMARY:Fuerza B · Circuito con mochila + bici en la calle 60'
+DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
+ n\nQUÉ CAMBIA: Circuito con mochila: simula subir y bajar con peso. En 
+ la tarde\, segunda salida en la calle.\n\nCalentamiento (8 min)\nBici 4 
+ min RPE 3–4 · 90/90 5/lado · paso lateral con banda 2×15 · puente 
+ de glúteo 1×15 · sentadilla sin peso 1×10\n\nCircuito con mochila 6 
+ kg ×3 (90 s entre vueltas)\nStep-up cajón 40 cm 10/pierna → RDL a un
+ a pierna 8 kg 10/pierna → carry 10 kg por mano 30 m → paso lateral c
+ on banda 15/lado → plancha lateral 30 s/lado\n\nSin mochila\nPrensa 3
+ ×12 · 80 kg · remo en polea 3×12 · 25 kg + jalón al pecho 3×10 ·
+  30 kg · almeja con banda 2×15/lado\n\nTarde · Bici en la calle\n60 m
+ in Z2. Busca un tramo con subida sostenida de 5–10 min (p. ej. avenida
+  en pendiente o camino a un cerro) y súbelo sentada a RPE 5.\n\nPlan y 
+ registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261211@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261211T090000
+DTEND;TZID=America/Santiago:20261211T103000
+SUMMARY:Bici 45' en la calle con Benja + escaladora + cadera
+DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
+ n\nQUÉ CAMBIA: Salida corta con Benja. Si llueve o la bici falla\, va e
+ l respaldo en el gimnasio.\n\nSesión\n45 min Z2 con tu bici junto a Ben
+ ja (≈12–15 km)\, sin carga.\nDespués\, en el gimnasio: 20 min de es
+ caladora con 6 kg a RPE 5 (pie completo en el escalón\, sin barras) + r
+ utina de cadera.\n\nAntes de salir con la bici (5 min)\nFrenos (que muer
+ dan sin llegar al puño)\, cambios en todos los piñones\, presión 30
+ –35 psi\, altura de sillín (pedal abajo: rodilla casi estirada). Casc
+ o\, luces\, agua\, cámara y bomba.\nTu Orión: anota si el piñón tras
+ ero salta con la cadena nueva (el taller lo dejó como pendiente) y si l
+ os frenos traseros frenan parejo.\n\nAnota: km\, tiempo\, sillín\, mano
+ s\, rodillas\, cadera.\n\nSI NO SE HACE LA SALIDA (gimnasio): Bici está
+ tica 45 min Z2 con 3×5 min a RPE 6 sentada a 65–75 rpm + 20 min de es
+ caladora con 6 kg.\n\nPlan y registro: https://claude.ai/artifact/CWSMhb
+ L2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261212@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Trabajo
+DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
+ n\nQUÉ CAMBIA: Fin de semana de trabajo. Solo cadera si te queda energ
+ ía.\n\nRutina de cadera (10 min\, no se salta)\n· 90/90 de cadera 5/la
+ do\n· Estiramiento de flexor de cadera en rodilla 2×40 s/lado\n· Puen
+ te de glúteo a una pierna 2×12/lado\n· Almeja con banda 2×15/lado\n
+ · Paso lateral con banda 2×15/lado\n· Plancha lateral 2×30 s/lado\n\
+ nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261213@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Trabajo
+DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
+ n\nQUÉ CAMBIA: Fin de semana de trabajo. Solo cadera si te queda energ
+ ía.\n\nRutina de cadera (10 min\, no se salta)\n· 90/90 de cadera 5/la
+ do\n· Estiramiento de flexor de cadera en rodilla 2×40 s/lado\n· Puen
+ te de glúteo a una pierna 2×12/lado\n· Almeja con banda 2×15/lado\n
+ · Paso lateral con banda 2×15/lado\n· Plancha lateral 2×30 s/lado\n\
+ nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261214@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261214T090000
+DTEND;TZID=America/Santiago:20261214T101500
+SUMMARY:Fuerza A + bici en la calle 1 h 15 con Benja
+DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
+ ás largas]\n\nQUÉ CAMBIA: Cargas según tu registro del 8/12: si queda
+ ste con RIR 2\, sube lo indicado\; si quedaste con RIR 3 o más\, sube e
+ l doble.\n\nCalentamiento (8 min)\nBici 4 min RPE 3–4 · 90/90 5/lado 
+ · paso lateral con banda 2×15 · puente de glúteo 1×15 · sentadilla
+  sin peso 1×10\n\nMañana · Fuerza A\nA1 Sentadilla: 4×5 @ RIR 2 · 4
+ 5 kg\nB1 RDL: 3×6 @ RIR 2 · 45 kg\nB2 Dead bug: 3×10/lado · 2–4 kg
+ \nC1 Step-down: 3×8/pierna · cajón 25 cm + 2 kg\nC2 Búlgara: 3×8/pi
+ erna @ RIR 2 · 10 kg por mano\nD1 Hip thrust: 3×10 · 60 kg\nD2 Gemelo
+  3×12 · 50 kg · D3 Pallof 3×10/lado · 10 kg\n\nTarde · Bici en la 
+ calle\n1 h 15 Z2 junto a Benja. Si la parrilla y las alforjas ya están 
+ instaladas\, lleva 4–6 kg para probar estabilidad y anclajes.\n\nCuán
+ do parar\nDolor muscular (agujetas) = normal\, se entrena igual.\nReduce
+  si la cadera o las rodillas duelen 3/10 o más\, si el dolor sube duran
+ te la serie o dura más de 24 h.\nDetén y avisa si hay dolor articular 
+ agudo\, hinchazón\, hormigueo o una rodilla que se traba.\n\nPlan y reg
+ istro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261215@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261215T090000
+DTEND;TZID=America/Santiago:20261215T103000
+SUMMARY:Cardio fuerte · Cambios de ritmo + caminadora 12 % con 8 kg
+DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
+ ás largas]\n\nQUÉ CAMBIA: Simula subidas de ripio con repechos. La moc
+ hila sube a 8 kg.\n\nSesión\nBici estática: 12 min calentamiento → 4
+ ×6 min alternando 2 min a RPE 8 / 2 min a RPE 6 / 2 min a RPE 8\, rec 4
+  min suave → 10 min Z2 → caminadora 25 min al 12 % con 8 kg\, 4\,5 k
+ m/h\, sin barras → 5 min plano.\n\nNunca subas mochila e inclinación 
+ el mismo día que una sesión nueva: si el 12 % con 8 kg te deja en RPE 
+ 8 o más\, baja a 10 %.\n\nPlan y registro: https://claude.ai/artifact/C
+ WSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261216@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261216T090000
+DTEND;TZID=America/Santiago:20261216T105000
+SUMMARY:Bici larga 90' en la calle + cadera
+DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
+ ás largas]\n\nQUÉ CAMBIA: Subida de duración: 90 min con un tramo lar
+ go de subida.\n\nSesión\n90 min Z2 con tu bici (≈25–30 km). Incluye
+  una subida sostenida de 15–20 min a RPE 5–6\, sentada a 65–75 rpm
+  (p. ej. hasta el inicio de un cerro o un camino precordillerano). Come 
+ algo cada 45 min y toma 500 ml de agua por hora.\n\nRutina de cadera (10
+  min\, no se salta)\n· 90/90 de cadera 5/lado\n· Estiramiento de flexo
+ r de cadera en rodilla 2×40 s/lado\n· Puente de glúteo a una pierna 2
+ ×12/lado\n· Almeja con banda 2×15/lado\n· Paso lateral con banda 2×
+ 15/lado\n· Plancha lateral 2×30 s/lado\n\nAntes de salir con la bici (
+ 5 min)\nFrenos (que muerdan sin llegar al puño)\, cambios en todos los 
+ piñones\, presión 30–35 psi\, altura de sillín (pedal abajo: rodill
+ a casi estirada). Casco\, luces\, agua\, cámara y bomba.\nTu Orión: an
+ ota si el piñón trasero salta con la cadena nueva (el taller lo dejó 
+ como pendiente) y si los frenos traseros frenan parejo.\n\nSI NO SE HACE
+  LA SALIDA (gimnasio): Bici estática 90 min Z2 con 2×15 min a RPE 6 a 
+ 65–75 rpm + rutina de cadera.\n\nPlan y registro: https://claude.ai/ar
+ tifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261217@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261217T090000
+DTEND;TZID=America/Santiago:20261217T103000
+SUMMARY:Cardio fuerte · Ensayo con la mochila de Cochamó
+DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
+ ás largas]\n\nQUÉ CAMBIA: Pruebas la mochila real con la que subes a C
+ ochamó (hasta 10 kg)\, el mismo día que Benja hace su ensayo. Si pesa 
+ más de 10 kg\, entrena con 10 y revisen qué sobra o qué lleva él.\n\
+ nSesión\nBici estática 25 min Z2 con 2×5 min a RPE 7 → caminadora 4
+ 5 min al 10 % con la mochila de Cochamó (máx. 10 kg)\, 4–4\,5 km/h\,
+  sin barras → 10 min bici suave.\n\nAnota: peso real de la mochila\, r
+ oces de hombros y cadera\, calzado\, molestias de cadera.\n\nPlan y regi
+ stro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261218@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261218T090000
+DTEND;TZID=America/Santiago:20261218T103000
+SUMMARY:Bici 60' en la calle con Benja · primera prueba con carga + esca
+ ladora
+DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
+ ás largas]\n\nQUÉ CAMBIA: Salida con Benja. Si el equipo de bici ya ll
+ egó\, va con 6–8 kg en las alforjas.\n\nSesión\n60 min Z2 (≈15–2
+ 0 km) con subidas a RPE 5–6 sentada. Con alforjas: 6–8 kg repartidos
+  parejo a los dos lados\, lo pesado abajo.\nDespués: 20 min de escalado
+ ra con 8 kg a RPE 5.\n\nAntes de salir con la bici (5 min)\nFrenos (que 
+ muerdan sin llegar al puño)\, cambios en todos los piñones\, presión 
+ 30–35 psi\, altura de sillín (pedal abajo: rodilla casi estirada). Ca
+ sco\, luces\, agua\, cámara y bomba.\nTu Orión: anota si el piñón tr
+ asero salta con la cadena nueva (el taller lo dejó como pendiente) y si
+  los frenos traseros frenan parejo.\n\nAnota: km\, desnivel si tienes GP
+ S\, sillín\, manos\, cadera\, cómo se siente la bici cargada en curvas
+  y frenando.\n\nSI NO SE HACE LA SALIDA (gimnasio): Bici estática 60 mi
+ n Z2 con 3×8 min a RPE 6 + 20 min de escaladora con 8 kg.\n\nPlan y reg
+ istro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261219@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Trabajo
+DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
+ ás largas]\n\nQUÉ CAMBIA: Fin de semana de trabajo. Solo cadera si te 
+ queda energía.\n\nRutina de cadera (10 min\, no se salta)\n· 90/90 de 
+ cadera 5/lado\n· Estiramiento de flexor de cadera en rodilla 2×40 s/la
+ do\n· Puente de glúteo a una pierna 2×12/lado\n· Almeja con banda 2
+ ×15/lado\n· Paso lateral con banda 2×15/lado\n· Plancha lateral 2×3
+ 0 s/lado\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14
+ EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261220@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Trabajo
+DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
+ ás largas]\n\nQUÉ CAMBIA: Fin de semana de trabajo. Solo cadera si te 
+ queda energía.\n\nRutina de cadera (10 min\, no se salta)\n· 90/90 de 
+ cadera 5/lado\n· Estiramiento de flexor de cadera en rodilla 2×40 s/la
+ do\n· Puente de glúteo a una pierna 2×12/lado\n· Almeja con banda 2
+ ×15/lado\n· Paso lateral con banda 2×15/lado\n· Plancha lateral 2×3
+ 0 s/lado\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14
+ EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261221@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261221T073000
+DTEND;TZID=America/Santiago:20261221T110000
+SUMMARY:Bici larga 3 h con Benja\, Cajón del Maipo
+DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
+ da al sur]\n\nQUÉ CAMBIA: Empiezan las salidas largas. Benja hace 4 h\;
+  tú haces ~3 h con 8–10 kg en alforjas y das la vuelta antes\, o él 
+ se adapta a tu ritmo. Si hacen el bikepacking opcional del 21–22\, av
+ ísame y ajusto el 22.\n\nSesión\nRuta: Puente Alto → San José de Ma
+ ipo y vuelta (≈45–50 km\, ≈500–700 m D+ estimado\; mide con GPS)
+ . Si vas bien a la hora 1 h 30\, sigue un poco más antes de dar la vuel
+ ta.\nZ2 todo el día\, subidas a RPE 5–6 sentada. Paradas cada 60 min\
+ , 40–60 g de carbohidrato por hora\, 500–750 ml de agua por hora. Sa
+ l temprano por el calor.\nUn día típico de la Carretera son 45–75 km
+  en ripio con desnivel: esta salida es tu primera mitad de etapa.\n\nAnt
+ es de salir con la bici (5 min)\nFrenos (que muerdan sin llegar al puño
+ )\, cambios en todos los piñones\, presión 30–35 psi\, altura de sil
+ lín (pedal abajo: rodilla casi estirada). Casco\, luces\, agua\, cámar
+ a y bomba.\nTu Orión: anota si el piñón trasero salta con la cadena n
+ ueva (el taller lo dejó como pendiente) y si los frenos traseros frenan
+  parejo.\n\nSI NO SE HACE LA SALIDA (gimnasio): Bici estática 2 h 30 Z2
+  con 3×15 min a RPE 6 a 65–75 rpm + 20 min de caminadora al 10 % con 
+ 8 kg.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDe
+ SWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261222@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261222T090000
+DTEND;TZID=America/Santiago:20261222T100000
+SUMMARY:Fuerza A · pre-salida + bici suave
+DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
+ da al sur]\n\nQUÉ CAMBIA: Mismas cargas del 14/12\, menos series. Step-
+ down liviano: el 28/12 subes a Cochamó.\n\nCalentamiento (8 min)\nBici 
+ 4 min RPE 3–4 · 90/90 5/lado · paso lateral con banda 2×15 · puent
+ e de glúteo 1×15 · sentadilla sin peso 1×10\n\nSesión\nA1 Sentadill
+ a: 3×5 @ RIR 2 · carga del 14/12\nB1 RDL: 2×6 @ RIR 2 · carga del 14
+ /12\nC1 Step-down: 2×8/pierna · peso corporal\nC2 Búlgara: 2×8/piern
+ a · carga del 14/12\nD1 Hip thrust 2×10 · D2 Gemelo 2×12 · D3 Pallo
+ f 2×10/lado\n\nFinal\n20 min bici Z2 suave.\n\nPlan y registro: https:/
+ /claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261223@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261223T080000
+DTEND;TZID=America/Santiago:20261223T130000
+SUMMARY:Cerro ~700 m D+ con 8–10 kg\, con Benja
+DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
+ da al sur]\n\nQUÉ CAMBIA: Benja hace ~1.000 m D+ con 12 kg\; tú haces 
+ ~700 m con 8–10 kg y te devuelves antes de la cumbre si hace falta. Es
+  como el primer día de Cochamó.\n\nSesión\nOpción A: Cerro Carbón c
+ on 8–10 kg (≈700 m D+)\, a tu ritmo\, y vuelta por el mismo sendero.
+ \nOpción B: Carbón + Manquehue como el de noviembre\, si te sientes mu
+ y bien.\nSal temprano\, 2 L de agua mínimo\, bastones si tienes. Usa la
+  mochila y el calzado del viaje.\nEn la bajada: pasos cortos\, rodillas 
+ apenas flectadas\, bastones adelante.\n\nEs la última sesión dura: 5 d
+ ías antes de Cochamó\, para que las agujetas se vayan a tiempo.\n\nSI 
+ NO SE HACE LA SALIDA (gimnasio): Escaladora 45 min con 8 kg (bloques de 
+ 15 min con 3 min suaves) + caminadora 30 min al 12 % con 8 kg + step-dow
+ n 3×8/pierna.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4
+ XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261224@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261224T090000
+DTEND;TZID=America/Santiago:20261224T101500
+SUMMARY:Bici Z2 60' cargada con Benja + cadera
+DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
+ da al sur]\n\nQUÉ CAMBIA: Salida suave con carga el día después del c
+ erro: soltar piernas y revisar el equipo armado.\n\nSesión\n60 min Z2 c
+ on 6–8 kg en alforjas (Benja hace 1 h 15). Si las piernas están muy c
+ argadas por el cerro\, 45 min sin carga.\n\nRutina de cadera (10 min\, n
+ o se salta)\n· 90/90 de cadera 5/lado\n· Estiramiento de flexor de cad
+ era en rodilla 2×40 s/lado\n· Puente de glúteo a una pierna 2×12/lad
+ o\n· Almeja con banda 2×15/lado\n· Paso lateral con banda 2×15/lado\
+ n· Plancha lateral 2×30 s/lado\n\nPlan y registro: https://claude.ai/a
+ rtifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261225@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Navidad · descanso
+DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
+ da al sur]\n\nQUÉ CAMBIA: Descanso. Solo cadera.\n\nRutina de cadera (1
+ 0 min\, no se salta)\n· 90/90 de cadera 5/lado\n· Estiramiento de flex
+ or de cadera en rodilla 2×40 s/lado\n· Puente de glúteo a una pierna 
+ 2×12/lado\n· Almeja con banda 2×15/lado\n· Paso lateral con banda 2
+ ×15/lado\n· Plancha lateral 2×30 s/lado\n\nPlan y registro: https://c
+ laude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261226@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Activación suave + armar mochila
+DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
+ da al sur]\n\nQUÉ CAMBIA: Si trabajas el 26\, hazlo antes o sáltalo. D
+ eja la mochila de Cochamó cerrada y pesada.\n\nSesión\n30 min bici Z2 
+ suave (antes de embalarla) o caminata Z2.\nArma la mochila de Cochamó: 
+ pésala y anota el total. Lo pesado (carpa\, cocina\, gran parte de la c
+ omida) va con Benja.\n\nPlan y registro: https://claude.ai/artifact/CWSM
+ hbL2m4XsGu14EDeSWH
+END:VEVENT
+BEGIN:VEVENT
+UID:cata-plan-20261227@rumbo-al-sur
+DTSTAMP:20261207T165746Z
+LAST-MODIFIED:20261207T165746Z
+DTSTART;TZID=America/Santiago:20261227T194500
+DTEND;TZID=America/Santiago:20261227T211500
+SUMMARY:Viaje · bus 19:45 a Puerto Montt
+DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
+ da al sur]\n\nQUÉ CAMBIA: Salida. Mañana subes a Cochamó (≈13 km co
+ n mochila\, 5–6 h\, por verificar).\n\nRutina de cadera (10 min\, no s
+ e salta)\n· 90/90 de cadera 5/lado\n· Estiramiento de flexor de cadera
+  en rodilla 2×40 s/lado\n· Puente de glúteo a una pierna 2×12/lado\n
+ · Almeja con banda 2×15/lado\n· Paso lateral con banda 2×15/lado\n·
+  Plancha lateral 2×30 s/lado\n\nDespués del plan\nDurante el viaje: fu
+ erza de mantención 2 veces por semana\, 15 min sin equipo: búlgara 3×
+ 10/pierna · step-down desde una roca 3×8/pierna · puente de glúteo a
+  una pierna 3×12 · plancha frontal y lateral 3×30 s · almeja con ban
+ da 2×15.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu1
+ 4EDeSWH
+END:VEVENT
+END:VCALENDAR
