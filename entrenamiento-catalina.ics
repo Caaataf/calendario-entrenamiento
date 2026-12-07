@@ -24,8 +24,8 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cata-plan-20261207@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261207T090000
 DTEND;TZID=America/Santiago:20261207T101500
 SUMMARY:Bici Z2 45' en el gimnasio + cadera + paseo de reconocimiento
@@ -50,8 +50,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261208@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261208T090000
 DTEND;TZID=America/Santiago:20261208T101500
 SUMMARY:Feriado · Fuerza A + bici en la calle 60'
@@ -77,8 +77,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261209@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261209T090000
 DTEND;TZID=America/Santiago:20261209T101500
 SUMMARY:Cardio · Umbral 3×8' + caminadora 10 % con 6 kg
@@ -94,8 +94,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261210@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261210T090000
 DTEND;TZID=America/Santiago:20261210T101000
 SUMMARY:Fuerza B · Circuito con mochila + bici en la calle 60'
@@ -115,8 +115,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261211@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261211T090000
 DTEND;TZID=America/Santiago:20261211T103000
 SUMMARY:Bici 45' en la calle con Benja + escaladora + cadera
@@ -138,8 +138,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261212@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -154,8 +154,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261213@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -170,8 +170,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261214@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261214T090000
 DTEND;TZID=America/Santiago:20261214T101500
 SUMMARY:Fuerza A + bici en la calle 1 h 15 con Benja
@@ -195,8 +195,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261215@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261215T090000
 DTEND;TZID=America/Santiago:20261215T103000
 SUMMARY:Cardio fuerte · Cambios de ritmo + caminadora 12 % con 8 kg
@@ -212,34 +212,35 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261216@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261216T090000
-DTEND;TZID=America/Santiago:20261216T105000
-SUMMARY:Bici larga 90' en la calle + cadera
+DTEND;TZID=America/Santiago:20261216T112000
+SUMMARY:Bici larga 2 h en la calle + cadera
 DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
- ás largas]\n\nQUÉ CAMBIA: Subida de duración: 90 min con un tramo lar
- go de subida.\n\nSesión\n90 min Z2 con tu bici (≈25–30 km). Incluye
-  una subida sostenida de 15–20 min a RPE 5–6\, sentada a 65–75 rpm
-  (p. ej. hasta el inicio de un cerro o un camino precordillerano). Come 
- algo cada 45 min y toma 500 ml de agua por hora.\n\nRutina de cadera (10
-  min\, no se salta)\n· 90/90 de cadera 5/lado\n· Estiramiento de flexo
- r de cadera en rodilla 2×40 s/lado\n· Puente de glúteo a una pierna 2
- ×12/lado\n· Almeja con banda 2×15/lado\n· Paso lateral con banda 2×
- 15/lado\n· Plancha lateral 2×30 s/lado\n\nAntes de salir con la bici (
- 5 min)\nFrenos (que muerdan sin llegar al puño)\, cambios en todos los 
- piñones\, presión 30–35 psi\, altura de sillín (pedal abajo: rodill
- a casi estirada). Casco\, luces\, agua\, cámara y bomba.\nTu Orión: an
- ota si el piñón trasero salta con la cadena nueva (el taller lo dejó 
- como pendiente) y si los frenos traseros frenan parejo.\n\nSI NO SE HACE
-  LA SALIDA (gimnasio): Bici estática 90 min Z2 con 2×15 min a RPE 6 a 
- 65–75 rpm + rutina de cadera.\n\nPlan y registro: https://claude.ai/ar
- tifact/CWSMhbL2m4XsGu14EDeSWH
+ ás largas]\n\nQUÉ CAMBIA: Subida de duración: 2 h con un tramo largo 
+ de subida. Es el paso intermedio antes de las 3 h del 21/12.\n\nSesión\
+ n2 h Z2 con tu bici (≈30–40 km). Incluye una subida sostenida de 15
+ –20 min a RPE 5–6\, sentada a 65–75 rpm (p. ej. hasta el inicio de
+  un cerro o un camino precordillerano). Come algo cada 45 min (40–60 g
+  de carbohidrato por hora) y toma 500 ml de agua por hora.\n\nRutina de 
+ cadera (10 min\, no se salta)\n· 90/90 de cadera 5/lado\n· Estiramient
+ o de flexor de cadera en rodilla 2×40 s/lado\n· Puente de glúteo a un
+ a pierna 2×12/lado\n· Almeja con banda 2×15/lado\n· Paso lateral con
+  banda 2×15/lado\n· Plancha lateral 2×30 s/lado\n\nAntes de salir con
+  la bici (5 min)\nFrenos (que muerdan sin llegar al puño)\, cambios en 
+ todos los piñones\, presión 30–35 psi\, altura de sillín (pedal aba
+ jo: rodilla casi estirada). Casco\, luces\, agua\, cámara y bomba.\nTu 
+ Orión: anota si el piñón trasero salta con la cadena nueva (el taller
+  lo dejó como pendiente) y si los frenos traseros frenan parejo.\n\nSI 
+ NO SE HACE LA SALIDA (gimnasio): Bici estática 2 h Z2 con 2×15 min a R
+ PE 6 a 65–75 rpm + rutina de cadera.\n\nPlan y registro: https://claud
+ e.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261217@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261217T090000
 DTEND;TZID=America/Santiago:20261217T103000
 SUMMARY:Cardio fuerte · Ensayo con la mochila de Cochamó
@@ -255,32 +256,33 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261218@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261218T090000
-DTEND;TZID=America/Santiago:20261218T103000
-SUMMARY:Bici 60' en la calle con Benja · primera prueba con carga + esca
- ladora
+DTEND;TZID=America/Santiago:20261218T110000
+SUMMARY:Bici 60' con Benja cargada + 30' sola · escaladora
 DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
- ás largas]\n\nQUÉ CAMBIA: Salida con Benja. Si el equipo de bici ya ll
- egó\, va con 6–8 kg en las alforjas.\n\nSesión\n60 min Z2 (≈15–2
- 0 km) con subidas a RPE 5–6 sentada. Con alforjas: 6–8 kg repartidos
-  parejo a los dos lados\, lo pesado abajo.\nDespués: 20 min de escalado
- ra con 8 kg a RPE 5.\n\nAntes de salir con la bici (5 min)\nFrenos (que 
- muerdan sin llegar al puño)\, cambios en todos los piñones\, presión 
- 30–35 psi\, altura de sillín (pedal abajo: rodilla casi estirada). Ca
- sco\, luces\, agua\, cámara y bomba.\nTu Orión: anota si el piñón tr
- asero salta con la cadena nueva (el taller lo dejó como pendiente) y si
-  los frenos traseros frenan parejo.\n\nAnota: km\, desnivel si tienes GP
- S\, sillín\, manos\, cadera\, cómo se siente la bici cargada en curvas
-  y frenando.\n\nSI NO SE HACE LA SALIDA (gimnasio): Bici estática 60 mi
- n Z2 con 3×8 min a RPE 6 + 20 min de escaladora con 8 kg.\n\nPlan y reg
- istro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+ ás largas]\n\nQUÉ CAMBIA: Salida con Benja y 30 min más por tu cuenta
+ \, para llegar a 1 h 30 en la calle. Si el equipo de bici ya llegó\, va
+  con 6–8 kg en las alforjas.\n\nSesión\n60 min Z2 con Benja + 30 min 
+ más sola (≈25 km en total) con subidas a RPE 5–6 sentada. Con alfor
+ jas: 6–8 kg repartidos parejo a los dos lados\, lo pesado abajo.\nDesp
+ ués: 20 min de escaladora con 8 kg a RPE 5.\n\nAntes de salir con la bi
+ ci (5 min)\nFrenos (que muerdan sin llegar al puño)\, cambios en todos 
+ los piñones\, presión 30–35 psi\, altura de sillín (pedal abajo: ro
+ dilla casi estirada). Casco\, luces\, agua\, cámara y bomba.\nTu Orión
+ : anota si el piñón trasero salta con la cadena nueva (el taller lo de
+ jó como pendiente) y si los frenos traseros frenan parejo.\n\nAnota: km
+ \, desnivel si tienes GPS\, sillín\, manos\, cadera\, cómo se siente l
+ a bici cargada en curvas y frenando.\n\nSI NO SE HACE LA SALIDA (gimnasi
+ o): Bici estática 60 min Z2 con 3×8 min a RPE 6 + 20 min de escaladora
+  con 8 kg.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu
+ 14EDeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261219@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -296,8 +298,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261220@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -313,8 +315,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261221@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261221T073000
 DTEND;TZID=America/Santiago:20261221T110000
 SUMMARY:Bici larga 3 h con Benja\, Cajón del Maipo
@@ -341,8 +343,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261222@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261222T090000
 DTEND;TZID=America/Santiago:20261222T100000
 SUMMARY:Fuerza A · pre-salida + bici suave
@@ -359,30 +361,31 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261223@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261223T080000
 DTEND;TZID=America/Santiago:20261223T130000
-SUMMARY:Cerro ~700 m D+ con 8–10 kg\, con Benja
+SUMMARY:Cerro ~800–1.000 m D+ con 8 kg\, con Benja
 DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
- da al sur]\n\nQUÉ CAMBIA: Benja hace ~1.000 m D+ con 12 kg\; tú haces 
- ~700 m con 8–10 kg y te devuelves antes de la cumbre si hace falta. Es
-  como el primer día de Cochamó.\n\nSesión\nOpción A: Cerro Carbón c
- on 8–10 kg (≈700 m D+)\, a tu ritmo\, y vuelta por el mismo sendero.
- \nOpción B: Carbón + Manquehue como el de noviembre\, si te sientes mu
- y bien.\nSal temprano\, 2 L de agua mínimo\, bastones si tienes. Usa la
-  mochila y el calzado del viaje.\nEn la bajada: pasos cortos\, rodillas 
- apenas flectadas\, bastones adelante.\n\nEs la última sesión dura: 5 d
- ías antes de Cochamó\, para que las agujetas se vayan a tiempo.\n\nSI 
- NO SE HACE LA SALIDA (gimnasio): Escaladora 45 min con 8 kg (bloques de 
- 15 min con 3 min suaves) + caminadora 30 min al 12 % con 8 kg + step-dow
- n 3×8/pierna.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4
- XsGu14EDeSWH
+ da al sur]\n\nQUÉ CAMBIA: Benja hace ~1.000 m D+ con 12 kg. En noviembr
+ e hiciste Carbón + Manquehue completo (10:00 a 19:00)\, así que puedes
+  apuntar a 800–1.000 m con 8 kg\, o a 700 m si subes con 10 kg. Es com
+ o el primer día de Cochamó.\n\nSesión\nOpción A: Carbón + Manquehue
+  con 8 kg\, como el de noviembre\, y compara tiempos (en noviembre: 45 m
+ in al Litre\, 1 h más a la cima del Carbón).\nOpción B: solo Cerro Ca
+ rbón con 10 kg (≈700 m D+) y vuelta por el mismo sendero.\nSal tempra
+ no\, 2 L de agua mínimo\, bastones si tienes. Usa la mochila y el calza
+ do del viaje.\nEn la bajada: pasos cortos\, rodillas apenas flectadas\, 
+ bastones adelante.\n\nEs la última sesión dura: 5 días antes de Cocha
+ mó\, para que las agujetas se vayan a tiempo.\n\nSI NO SE HACE LA SALID
+ A (gimnasio): Escaladora 45 min con 8 kg (bloques de 15 min con 3 min su
+ aves) + caminadora 30 min al 12 % con 8 kg + step-down 3×8/pierna.\n\nP
+ lan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261224@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261224T090000
 DTEND;TZID=America/Santiago:20261224T101500
 SUMMARY:Bici Z2 60' cargada con Benja + cadera
@@ -399,8 +402,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261225@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -415,8 +418,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261226@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -431,8 +434,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261227@rumbo-al-sur
-DTSTAMP:20261207T165746Z
-LAST-MODIFIED:20261207T165746Z
+DTSTAMP:20261207T170250Z
+LAST-MODIFIED:20261207T170250Z
 DTSTART;TZID=America/Santiago:20261227T194500
 DTEND;TZID=America/Santiago:20261227T211500
 SUMMARY:Viaje · bus 19:45 a Puerto Montt
