@@ -24,8 +24,8 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cata-plan-20261207@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261207T090000
 DTEND;TZID=America/Santiago:20261207T101500
 SUMMARY:Bici Z2 45' en el gimnasio + cadera + paseo de reconocimiento
@@ -50,8 +50,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261208@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261208T090000
 DTEND;TZID=America/Santiago:20261208T104000
 SUMMARY:Feriado · Fuerza A + cadera + bici en la calle 75'
@@ -63,34 +63,39 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
  RPE 3–4 · 90/90 5/lado · paso lateral con banda 2×15 · puente de g
  lúteo 1×15 · sentadilla sin peso 1×10\n\nGimnasio · Fuerza A (cierr
  a a las 16:00)\nA1 Sentadilla: 4×6 @ RIR 2 · 40 kg (barra + 10 por lad
- o)\nB1 Peso muerto rumano (RDL): 3×8 @ RIR 2 · 40 kg\nB2 Dead bug: 3×
- 8/lado · 2 kg (próxima vez 3–4 kg)\nC1 Step-up (hoy en vez del step-
- down): 3×8/pierna · step de 20 cm\nC2 Búlgara: 3×8/pierna @ RIR 2 ·
-  7 kg por mano\nD1 Puente de glúteo en el suelo (reemplaza al hip thrus
- t): 3×12 @ RIR 2 · 15–20 kg sobre la cadera\nD2 Sóleo en máquina s
- entada: 3×15 · 25–30 kg\nD3 Gemelo de pie en el step: 2×15 sin peso
- \, mano en la pared\nD4 Step-down opcional: 2×8/pierna\, step de 20 cm\
- , bajada en 3 s\nE Pallof: 3×10/lado · 7\,5 kg\n\nRutina de cadera (10
-  min\, no se salta)\n· 90/90 de cadera 5/lado\n· Estiramiento de flexo
- r de cadera en rodilla 2×40 s/lado\n· Puente de glúteo a una pierna 2
- ×12/lado\n· Almeja con banda 2×15/lado\n· Paso lateral con banda 2×
- 15/lado\n· Plancha lateral 2×30 s/lado\n\nTarde · Bici en la calle (~
- 19:00)\n75 min Z2 con tu bici\, sin carga: cubre la salida de hoy y la b
- ici Z2 que no alcanzó en el gimnasio. Incluye 2–3 subidas cortas a RP
- E 5 sentada. Si las piernas están muy cargadas\, todo en Z1.\nCome algo
-  antes de salir. Si se hace de noche: luz delantera y trasera\, casco\, 
- algo reflectante\, calles iluminadas.\nAnota cómo respondió el piñón
-  trasero.\n\nCuándo parar\nDolor muscular (agujetas) = normal\, se entr
- ena igual.\nReduce si la cadera o las rodillas duelen 3/10 o más\, si e
- l dolor sube durante la serie o dura más de 24 h.\nDetén y avisa si ha
- y dolor articular agudo\, hinchazón\, hormigueo o una rodilla que se tr
- aba.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeS
- WH
+ o) · descanso 2–3 min\nB1 Peso muerto rumano (RDL): 3×8 @ RIR 2 · 4
+ 0 kg · descanso 2–3 min\nB2 Dead bug: 3×8/lado · 2 kg (próxima vez
+  3–4 kg) · descanso 60 s\nC1 Step-up (hoy en vez del step-down): 3×8
+ /pierna · step de 20 cm · descanso 90 s\nC2 Búlgara: 3×8/pierna @ RI
+ R 2 · 7 kg por mano · descanso 90 s\nD1 Puente de glúteo en el suelo 
+ (reemplaza al hip thrust): 3×12 @ RIR 2 · 15–20 kg sobre la cadera 
+ · descanso 90 s\nD2 Sóleo en máquina sentada: 3×15 · 25–30 kg · 
+ descanso 60 s\nD3 Gemelo de pie en el step: 2×15 sin peso\, mano en la 
+ pared · descanso 60 s\nD4 Step-down opcional: 2×8/pierna\, step de 20 
+ cm\, bajada en 3 s · descanso 60 s\nE Pallof: 3×10/lado · 7\,5 kg · 
+ descanso 60 s\n\nDescansos\nEntre series: 2–3 min en sentadilla y RDL 
+ · 90 s en ejercicios a una pierna y puente/hip thrust · 60 s en gemelo
+ \, core y Pallof. En los ejercicios a una pierna\, sin pausa entre la de
+ recha y la izquierda.\n\nRutina de cadera (10 min\, no se salta)\n· 90/
+ 90 de cadera 5/lado\n· Estiramiento de flexor de cadera en rodilla 2×4
+ 0 s/lado\n· Puente de glúteo a una pierna 2×12/lado\n· Almeja con ba
+ nda 2×15/lado\n· Paso lateral con banda 2×15/lado\n· Plancha lateral
+  2×30 s/lado\n\nTarde · Bici en la calle (~19:00)\n75 min Z2 con tu bi
+ ci\, sin carga: cubre la salida de hoy y la bici Z2 que no alcanzó en e
+ l gimnasio. Incluye 2–3 subidas cortas a RPE 5 sentada. Si las piernas
+  están muy cargadas\, todo en Z1.\nCome algo antes de salir. Si se hace
+  de noche: luz delantera y trasera\, casco\, algo reflectante\, calles i
+ luminadas.\nAnota cómo respondió el piñón trasero.\n\nCuándo parar\
+ nDolor muscular (agujetas) = normal\, se entrena igual.\nReduce si la ca
+ dera o las rodillas duelen 3/10 o más\, si el dolor sube durante la ser
+ ie o dura más de 24 h.\nDetén y avisa si hay dolor articular agudo\, h
+ inchazón\, hormigueo o una rodilla que se traba.\n\nPlan y registro: ht
+ tps://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261209@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261209T090000
 DTEND;TZID=America/Santiago:20261209T101500
 SUMMARY:Cardio · Umbral 3×8' (referencia) + caminadora 10 % con 6 kg
@@ -109,8 +114,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261210@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261210T090000
 DTEND;TZID=America/Santiago:20261210T101000
 SUMMARY:Fuerza B · Circuito con mochila + bici en la calle 60'
@@ -123,15 +128,16 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
  a pierna 8 kg 10/pierna → carry 10 kg por mano 30 m → paso lateral c
  on banda 15/lado → plancha lateral 30 s/lado\n\nSin mochila\nPrensa 3
  ×12 · 80 kg · remo en polea 3×12 · 25 kg + jalón al pecho 3×10 ·
-  30 kg · almeja con banda 2×15/lado\n\nTarde · Bici en la calle\n60 m
- in Z2. Busca un tramo con subida sostenida de 5–10 min (p. ej. avenida
-  en pendiente o camino a un cerro) y súbelo sentada a RPE 5.\n\nPlan y 
- registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+  30 kg · almeja con banda 2×15/lado\nDescanso: 90 s entre series de pr
+ ensa\, remo y jalón\; 60 s en la almeja.\n\nTarde · Bici en la calle\n
+ 60 min Z2. Busca un tramo con subida sostenida de 5–10 min (p. ej. ave
+ nida en pendiente o camino a un cerro) y súbelo sentada a RPE 5.\n\nPla
+ n y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261211@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261211T090000
 DTEND;TZID=America/Santiago:20261211T103000
 SUMMARY:Bici 45' en la calle con Benja + escaladora + cadera
@@ -153,8 +159,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261212@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -169,8 +175,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261213@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -185,8 +191,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261214@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261214T090000
 DTEND;TZID=America/Santiago:20261214T101500
 SUMMARY:Fuerza A + bici en la calle 1 h 15 con Benja
@@ -196,26 +202,31 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
  l doble.\n\nCalentamiento (8 min)\nBici 4 min RPE 3–4 · 90/90 5/lado 
  · paso lateral con banda 2×15 · puente de glúteo 1×15 · sentadilla
   sin peso 1×10\n\nMañana · Fuerza A\nA1 Sentadilla: 4×5 @ RIR 2 · 4
- 5 kg\nB1 RDL: 3×6 @ RIR 2 · 45 kg\nB2 Dead bug: 3×10/lado · 3–4 kg
-  (solo si la zona lumbar no se despega del suelo)\nC1 Step-down: 3×8/pi
- erna · cajón 25 cm + 2 kg\nC2 Búlgara: 3×8/pierna @ RIR 2 · 8 kg po
- r mano (el 8/12 hiciste 7\; si esas series quedaron con RIR 3 o más\, 9
-  kg)\nD1 Hip thrust: 3×10 · 60 kg (sin máquina libre: puente de glút
- eo en el suelo 3×12 · 20–25 kg)\nD2 Sóleo en máquina sentada 3×15
-  · 30 kg + gemelo de pie en el step 2×15 · D3 Pallof 3×10/lado · 10
-  kg\n\nTarde · Bici en la calle\n1 h 15 Z2 junto a Benja. Si la parrill
- a y las alforjas ya están instaladas\, lleva 4–6 kg para probar estab
- ilidad y anclajes.\n\nCuándo parar\nDolor muscular (agujetas) = normal\
- , se entrena igual.\nReduce si la cadera o las rodillas duelen 3/10 o m
- ás\, si el dolor sube durante la serie o dura más de 24 h.\nDetén y a
- visa si hay dolor articular agudo\, hinchazón\, hormigueo o una rodilla
-  que se traba.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4
- XsGu14EDeSWH
+ 5 kg · descanso 2–3 min\nB1 RDL: 3×6 @ RIR 2 · 45 kg · descanso 2
+ –3 min\nB2 Dead bug: 3×10/lado · 3–4 kg (solo si la zona lumbar no
+  se despega del suelo) · descanso 60 s\nC1 Step-down: 3×8/pierna · ca
+ jón 25 cm + 2 kg · descanso 90 s\nC2 Búlgara: 3×8/pierna @ RIR 2 · 
+ 8 kg por mano (el 8/12 hiciste 7\; si esas series quedaron con RIR 3 o m
+ ás\, 9 kg) · descanso 90 s\nD1 Hip thrust: 3×10 · 60 kg (sin máquin
+ a libre: puente de glúteo en el suelo 3×12 · 20–25 kg) · descanso 
+ 90 s\nD2 Sóleo en máquina sentada 3×15 · 30 kg + gemelo de pie en el
+  step 2×15 · D3 Pallof 3×10/lado · 10 kg · descanso 60 s\n\nDescans
+ os\nEntre series: 2–3 min en sentadilla y RDL · 90 s en ejercicios a 
+ una pierna y puente/hip thrust · 60 s en gemelo\, core y Pallof. En los
+  ejercicios a una pierna\, sin pausa entre la derecha y la izquierda.\n\
+ nTarde · Bici en la calle\n1 h 15 Z2 junto a Benja. Si la parrilla y la
+ s alforjas ya están instaladas\, lleva 4–6 kg para probar estabilidad
+  y anclajes.\n\nCuándo parar\nDolor muscular (agujetas) = normal\, se e
+ ntrena igual.\nReduce si la cadera o las rodillas duelen 3/10 o más\, s
+ i el dolor sube durante la serie o dura más de 24 h.\nDetén y avisa si
+  hay dolor articular agudo\, hinchazón\, hormigueo o una rodilla que se
+  traba.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14E
+ DeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261215@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261215T090000
 DTEND;TZID=America/Santiago:20261215T102000
 SUMMARY:Cardio fuerte · VO₂max 5×2' + caminadora 12 % con 8 kg
@@ -237,8 +248,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261216@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261216T090000
 DTEND;TZID=America/Santiago:20261216T112000
 SUMMARY:Bici larga 2 h en la calle + cadera
@@ -264,8 +275,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261217@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261217T090000
 DTEND;TZID=America/Santiago:20261217T103000
 SUMMARY:Cardio fuerte · Ensayo con la mochila de Cochamó
@@ -281,8 +292,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261218@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261218T090000
 DTEND;TZID=America/Santiago:20261218T110000
 SUMMARY:Bici 60' con Benja cargada + 30' sola · escaladora
@@ -306,8 +317,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261219@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -323,8 +334,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261220@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -340,8 +351,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261221@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261221T073000
 DTEND;TZID=America/Santiago:20261221T110000
 SUMMARY:Bici larga 3 h con Benja\, Cajón del Maipo
@@ -368,8 +379,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261222@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261222T090000
 DTEND;TZID=America/Santiago:20261222T102000
 SUMMARY:Fuerza A pre-salida + VO₂max 4×2' de cierre
@@ -379,20 +390,24 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
  a muerte: mismo esfuerzo\, mira si los vatios suben.\n\nCalentamiento (8
   min)\nBici 4 min RPE 3–4 · 90/90 5/lado · paso lateral con banda 2
  ×15 · puente de glúteo 1×15 · sentadilla sin peso 1×10\n\nSesión\
- nA1 Sentadilla: 3×5 @ RIR 2 · carga del 14/12\nB1 RDL: 2×6 @ RIR 2 ·
-  carga del 14/12\nC1 Step-down: 2×8/pierna · peso corporal\nC2 Búlgar
- a: 2×8/pierna · carga del 14/12\nD1 Hip thrust o puente de glúteo 2×
- 10 · D2 Sóleo sentada 2×15 + talones en el step 1×15 · D3 Pallof 2
- ×10/lado\n\nFinal · VO₂max de cierre\nBici estática: 10 min Z2 → 
- 4×2 min a RPE 8–9\, recuperación 2 min → 5 min suave.\nCompara los
-  vatios medios con los del 15/12: si subieron con el mismo RPE\, vas bie
- n encaminada.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4X
- sGu14EDeSWH
+ nA1 Sentadilla: 3×5 @ RIR 2 · carga del 14/12 · descanso 2–3 min\nB
+ 1 RDL: 2×6 @ RIR 2 · carga del 14/12 · descanso 2–3 min\nC1 Step-do
+ wn: 2×8/pierna · peso corporal · descanso 90 s\nC2 Búlgara: 2×8/pie
+ rna · carga del 14/12 · descanso 90 s\nD1 Hip thrust o puente de glút
+ eo 2×10 · D2 Sóleo sentada 2×15 + talones en el step 1×15 · D3 Pal
+ lof 2×10/lado · descanso 60 s\n\nDescansos\nEntre series: 2–3 min en
+  sentadilla y RDL · 90 s en ejercicios a una pierna y puente/hip thrust
+  · 60 s en gemelo\, core y Pallof. En los ejercicios a una pierna\, sin
+  pausa entre la derecha y la izquierda.\n\nFinal · VO₂max de cierre\n
+ Bici estática: 10 min Z2 → 4×2 min a RPE 8–9\, recuperación 2 min
+  → 5 min suave.\nCompara los vatios medios con los del 15/12: si subie
+ ron con el mismo RPE\, vas bien encaminada.\n\nPlan y registro: https://
+ claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261223@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261223T080000
 DTEND;TZID=America/Santiago:20261223T130000
 SUMMARY:Cerro ~800–1.000 m D+ con 8 kg\, con Benja
@@ -414,8 +429,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261224@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261224T090000
 DTEND;TZID=America/Santiago:20261224T101500
 SUMMARY:Bici Z2 60' cargada con Benja + cadera
@@ -432,8 +447,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261225@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -448,8 +463,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261226@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -464,8 +479,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261227@rumbo-al-sur
-DTSTAMP:20261208T180451Z
-LAST-MODIFIED:20261208T180451Z
+DTSTAMP:20261208T181606Z
+LAST-MODIFIED:20261208T181606Z
 DTSTART;TZID=America/Santiago:20261227T194500
 DTEND;TZID=America/Santiago:20261227T211500
 SUMMARY:Viaje · bus 19:45 a Puerto Montt
