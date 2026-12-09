@@ -24,8 +24,8 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cata-plan-20261207@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261207T090000
 DTEND;TZID=America/Santiago:20261207T101500
 SUMMARY:Bici Z2 45' en el gimnasio + cadera + paseo de reconocimiento
@@ -50,8 +50,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261208@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261208T090000
 DTEND;TZID=America/Santiago:20261208T104000
 SUMMARY:Feriado · Fuerza A + cadera + bici en la calle 75'
@@ -94,8 +94,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261209@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261209T090000
 DTEND;TZID=America/Santiago:20261209T101500
 SUMMARY:Cardio · Umbral 3×8' (referencia) + caminadora 10 % con 6 kg
@@ -103,19 +103,24 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
  n\nQUÉ CAMBIA: Primera sesión de umbral y tu primera referencia: los v
  atios medios del tercer intervalo son tu punto de partida para comparar 
  el 22/12.\n\nSesión\nBici estática: 12 min calentamiento → 3×8 min 
- a RPE 7 (3–5 palabras\, FC ~165–180)\, recuperación 4 min suave →
-  transición → 20 min caminadora al 10 % con mochila de 6 kg\, 4\,5–
- 5 km/h\, sin barras → 5 min plano.\n\nUmbral = un esfuerzo que podría
- s sostener ~40 min. Si en la tercera repetición no llegas a RPE 7 sin s
- ubir a 8–9\, baja la resistencia.\n\nReferencia\nAnota los vatios (o n
- ivel) medios y la FC del final de cada intervalo. El tercero es tu núme
- ro de referencia.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL
- 2m4XsGu14EDeSWH
+ a RPE 7 (3–5 palabras)\, recuperación 4 min suave → transición →
+  20 min caminadora al 10 % con mochila de 6 kg\, 4\,5–5 km/h\, sin bar
+ ras → 5 min plano.\n\nUmbral = un esfuerzo que podrías sostener ~40 m
+ in. Si en la tercera repetición no llegas a RPE 7 sin subir a 8–9\, b
+ aja la resistencia.\n\nReferencia y calibración de tu FC\nGuíate por e
+ l esfuerzo\, no por el pulso: cada intervalo a RPE 7 (te cuesta hablar\,
+  solo frases cortas de 3–5 palabras)\, aunque el reloj marque más o m
+ enos de lo esperado. Las FC del plan son estimadas por edad y tu pulso c
+ orre más alto que eso.\nAl final de cada intervalo anota la FC: el prom
+ edio de los últimos minutos del tercero es TU FC de umbral. Con ese nú
+ mero recalculo tus zonas.\nAnota los vatios (o nivel) medios y la FC del
+  final de cada intervalo. El tercero es tu número de referencia.\n\nPla
+ n y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261210@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261210T090000
 DTEND;TZID=America/Santiago:20261210T101000
 SUMMARY:Fuerza B · Circuito con mochila + bici en la calle 60'
@@ -136,8 +141,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261211@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261211T090000
 DTEND;TZID=America/Santiago:20261211T103000
 SUMMARY:Bici 45' en la calle con Benja + escaladora + cadera
@@ -159,8 +164,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261212@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -175,8 +180,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261213@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -191,8 +196,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261214@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261214T090000
 DTEND;TZID=America/Santiago:20261214T101500
 SUMMARY:Fuerza A + bici en la calle 1 h 15 con Benja
@@ -225,8 +230,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261215@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261215T090000
 DTEND;TZID=America/Santiago:20261215T102000
 SUMMARY:Cardio fuerte · VO₂max 5×2' + caminadora 12 % con 8 kg
@@ -248,8 +253,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261216@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261216T090000
 DTEND;TZID=America/Santiago:20261216T112000
 SUMMARY:Bici larga 2 h en la calle + cadera
@@ -275,8 +280,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261217@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261217T090000
 DTEND;TZID=America/Santiago:20261217T103000
 SUMMARY:Cardio fuerte · Ensayo con la mochila de Cochamó
@@ -292,8 +297,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261218@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261218T090000
 DTEND;TZID=America/Santiago:20261218T110000
 SUMMARY:Bici 60' con Benja cargada + 30' sola · escaladora
@@ -317,8 +322,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261219@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -334,8 +339,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261220@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -351,8 +356,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261221@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261221T073000
 DTEND;TZID=America/Santiago:20261221T110000
 SUMMARY:Bici larga 3 h con Benja\, Cajón del Maipo
@@ -379,8 +384,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261222@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261222T090000
 DTEND;TZID=America/Santiago:20261222T102000
 SUMMARY:Fuerza A pre-salida + VO₂max 4×2' de cierre
@@ -406,8 +411,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261223@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261223T080000
 DTEND;TZID=America/Santiago:20261223T130000
 SUMMARY:Cerro ~800–1.000 m D+ con 8 kg\, con Benja
@@ -429,8 +434,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261224@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261224T090000
 DTEND;TZID=America/Santiago:20261224T101500
 SUMMARY:Bici Z2 60' cargada con Benja + cadera
@@ -447,8 +452,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261225@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -463,8 +468,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261226@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -479,8 +484,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261227@rumbo-al-sur
-DTSTAMP:20261208T195002Z
-LAST-MODIFIED:20261208T195002Z
+DTSTAMP:20261209T022354Z
+LAST-MODIFIED:20261209T022354Z
 DTSTART;TZID=America/Santiago:20261227T194500
 DTEND;TZID=America/Santiago:20261227T211500
 SUMMARY:Viaje · bus 19:45 a Puerto Montt
