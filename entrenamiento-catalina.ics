@@ -24,8 +24,8 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cata-plan-20261207@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261207T090000
 DTEND;TZID=America/Santiago:20261207T101500
 SUMMARY:Bici Z2 45' en el gimnasio + cadera + paseo de reconocimiento
@@ -50,8 +50,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261208@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261208T090000
 DTEND;TZID=America/Santiago:20261208T104000
 SUMMARY:Feriado · Fuerza A + cadera + bici en la calle 75'
@@ -94,8 +94,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261209@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261209T090000
 DTEND;TZID=America/Santiago:20261209T101500
 SUMMARY:Cardio · Umbral 3×8' (referencia) + caminadora 10 % con 6 kg
@@ -119,8 +119,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261210@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -161,8 +161,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261211@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261211T090000
 DTEND;TZID=America/Santiago:20261211T111500
 SUMMARY:Umbral 3×8' + circuito con mochila + bici Z2 larga (de día\, an
@@ -215,8 +215,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261212@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -231,8 +231,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261213@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -247,68 +247,74 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261214@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
-DTSTART;TZID=America/Santiago:20261214T090000
-DTEND;TZID=America/Santiago:20261214T101500
-SUMMARY:Fuerza A + bici en la calle 1 h 15 con Benja
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Cardio fuerte · VO₂max 5×2' + caminadora 12 % con 8 kg
 DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
- ás largas]\n\nQUÉ CAMBIA: Cargas según tu registro del 8/12. Con barr
- a se sube de a 5 kg (un disco de 2\,5 por lado): si quedaste con RIR 2\,
-  usa lo indicado\; si quedaste con RIR 3 o más\, súmale 5 kg más.\n\n
- Calentamiento (8 min)\nBici 4 min RPE 3–4 · 90/90 5/lado · paso late
- ral con banda 2×15 · puente de glúteo 1×15 · sentadilla sin peso 1
- ×10\n\nMañana · Fuerza A\nA1 Sentadilla: 4×5 @ RIR 2 · 45 kg · des
- canso 2–3 min\nB1 RDL: 3×6 @ RIR 2 · 45 kg · descanso 2–3 min\nB2
-  Dead bug: 3×10/lado · 3–4 kg (solo si la zona lumbar no se despega 
- del suelo) · descanso 60 s\nC1 Step-down: 3×8/pierna · cajón 25 cm +
-  2 kg · descanso 90 s\nC2 Búlgara: 3×8/pierna @ RIR 2 · 8 kg por man
- o (el 8/12 hiciste 7\; si esas series quedaron con RIR 3 o más\, 9 kg) 
- · descanso 90 s\nD1 Hip thrust: 3×10 · 60 kg (sin máquina libre: pue
- nte de glúteo en el suelo 3×12 · 20–25 kg) · descanso 90 s\nD2 Só
- leo en máquina sentada 3×15 · 30 kg + gemelo de pie en el step 2×15 
- · D3 Pallof 3×10/lado · 10 kg · descanso 60 s\nF Resistencia de cuá
- driceps: sentadilla isométrica en pared 3×45 s (rodillas a 90°\, espa
- lda apoyada) + extensión de rodilla en máquina 2×20 liviano · descan
- so 60 s\n\nDescansos\nEntre series: 2–3 min en sentadilla y RDL · 90 
- s en ejercicios a una pierna y puente/hip thrust · 60 s en gemelo\, cor
- e y Pallof. En los ejercicios a una pierna\, sin pausa entre la derecha 
- y la izquierda.\n\nTarde · Bici en la calle\n1 h 15 Z2 junto a Benja. S
- i la parrilla y las alforjas ya están instaladas\, lleva 4–6 kg para 
- probar estabilidad y anclajes.\n\nCuándo parar\nDolor muscular (agujeta
- s) = normal\, se entrena igual.\nReduce si la cadera o las rodillas duel
- en 3/10 o más\, si el dolor sube durante la serie o dura más de 24 h.\
- nDetén y avisa si hay dolor articular agudo\, hinchazón\, hormigueo o 
- una rodilla que se traba.\n\nPlan y registro: https://claude.ai/artifact
- /CWSMhbL2m4XsGu14EDeSWH
+ ás largas]\n\nQUÉ CAMBIA: Cambiado con el martes 15/12 porque hoy est
+ ás corta de tiempo. Primera sesión de intensidad alta: intervalos cort
+ os a RPE 8–9. Más cortos que los de Benja (2 min y no 3) porque es la
+  primera vez\; se trata de aprender a sostener el cansancio sin desarmar
+ se. Vatios según tu medición del 11/12 (umbral ~80–90 W).\n\nSesión
+ \nBici estática: 15 min calentamiento con 2 aceleraciones de 20 s → 5
+ ×2 min a RPE 8–9 (solo 1–2 palabras\, ~100–120 W como punto de pa
+ rtida)\, recuperación 2 min muy suave → 10 min Z2 (50–70 W) → cam
+ inadora 20 min al 12 % con 8 kg\, 4\,5 km/h\, sin barras → 5 min plano
+ .\n\nCómo hacerla bien\nCadencia 90–100\, no más: sube la resistenci
+ a en vez de pedalear más rápido. La primera repetición debe sentirse 
+ dura pero controlada\; si en la cuarta ya no puedes mantener los vatios 
+ de la primera\, partiste muy fuerte.\nParte la primera en 100 W: si a lo
+ s 2 min te sobró\, sube 10 W en la siguiente. Anota los vatios medios y
+  la FC de cada repetición.\nSi alguna repetición te deja mareada o con
+  náuseas\, corta ahí y termina con Z2.\n\nSi te falta tiempo\nCorta la
+  caminadora a 10 min. Los 5×2' no se cortan.\n\nPlan y registro: https:
+ //claude.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261215@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261215T090000
-DTEND;TZID=America/Santiago:20261215T102000
-SUMMARY:Cardio fuerte · VO₂max 5×2' + caminadora 12 % con 8 kg
+DTEND;TZID=America/Santiago:20261215T101500
+SUMMARY:Fuerza A + bici en la calle 1 h 15 con Benja
 DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
- ás largas]\n\nQUÉ CAMBIA: Primera sesión de intensidad alta: interval
- os cortos a RPE 8–9. Más cortos que los de Benja (2 min y no 3) porqu
- e es la primera vez\; se trata de aprender a sostener el cansancio sin d
- esarmarse.\n\nSesión\nBici estática: 15 min calentamiento con 2 aceler
- aciones de 20 s → 5×2 min a RPE 8–9 (solo 1–2 palabras\, FC ~180
- –190)\, recuperación 2 min muy suave → 10 min Z2 → caminadora 20 
- min al 12 % con 8 kg\, 4\,5 km/h\, sin barras → 5 min plano.\n\nCómo 
- hacerla bien\nCadencia 90–100\, no más: sube la resistencia en vez de
-  pedalear más rápido. La primera repetición debe sentirse dura pero c
- ontrolada\; si en la cuarta ya no puedes mantener los vatios de la prime
- ra\, partiste muy fuerte.\nAnota los vatios medios de cada repetición: 
- es tu segunda referencia.\nSi alguna repetición te deja mareada o con n
- áuseas\, corta ahí y termina con Z2.\n\nPlan y registro: https://claud
- e.ai/artifact/CWSMhbL2m4XsGu14EDeSWH
+ ás largas]\n\nQUÉ CAMBIA: Cambiado con el lunes 14/12 (ese día faltab
+ a tiempo). Cargas según tu registro del 8/12. Con barra se sube de a 5 
+ kg (un disco de 2\,5 por lado): si quedaste con RIR 2\, usa lo indicado\
+ ; si quedaste con RIR 3 o más\, súmale 5 kg más.\n\nCalentamiento (8 
+ min)\nBici 4 min RPE 3–4 · 90/90 5/lado · paso lateral con banda 2×
+ 15 · puente de glúteo 1×15 · sentadilla sin peso 1×10\n\nMañana ·
+  Fuerza A\nA1 Sentadilla: 4×5 @ RIR 2 · 45 kg · descanso 2–3 min\nB
+ 1 RDL: 3×6 @ RIR 2 · 45 kg · descanso 2–3 min\nB2 Dead bug: 3×10/l
+ ado · 3–4 kg (solo si la zona lumbar no se despega del suelo) · desc
+ anso 60 s\nC1 Step-down: 3×8/pierna · cajón 25 cm + 2 kg · descanso 
+ 90 s\nC2 Búlgara: 3×8/pierna @ RIR 2 · 8 kg por mano (el 8/12 hiciste
+  7\; si esas series quedaron con RIR 3 o más\, 9 kg) · descanso 90 s\n
+ D1 Hip thrust: 3×10 · 60 kg (sin máquina libre: puente de glúteo en 
+ el suelo 3×12 · 20–25 kg) · descanso 90 s\nD2 Sóleo en máquina se
+ ntada 3×15 · 30 kg + gemelo de pie en el step 2×15 · D3 Pallof 3×10
+ /lado · 10 kg · descanso 60 s\nF Resistencia de cuádriceps: sentadill
+ a isométrica en pared 3×45 s (rodillas a 90°\, espalda apoyada) + ext
+ ensión de rodilla en máquina 2×20 liviano · descanso 60 s\n\nDescans
+ os\nEntre series: 2–3 min en sentadilla y RDL · 90 s en ejercicios a 
+ una pierna y puente/hip thrust · 60 s en gemelo\, core y Pallof. En los
+  ejercicios a una pierna\, sin pausa entre la derecha y la izquierda.\n\
+ nTarde · Bici en la calle\n1 h 15 Z2 junto a Benja. Si la parrilla y la
+ s alforjas ya están instaladas\, lleva 4–6 kg para probar estabilidad
+  y anclajes.\n\nCuándo parar\nDolor muscular (agujetas) = normal\, se e
+ ntrena igual.\nReduce si la cadera o las rodillas duelen 3/10 o más\, s
+ i el dolor sube durante la serie o dura más de 24 h.\nDetén y avisa si
+  hay dolor articular agudo\, hinchazón\, hormigueo o una rodilla que se
+  traba.\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2m4XsGu14E
+ DeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261216@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261216T090000
 DTEND;TZID=America/Santiago:20261216T112000
 SUMMARY:Bici larga 2 h en la calle + cadera
@@ -334,8 +340,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261217@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261217T090000
 DTEND;TZID=America/Santiago:20261217T103000
 SUMMARY:Cardio fuerte · Ensayo con la mochila de Cochamó
@@ -351,8 +357,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261218@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261218T090000
 DTEND;TZID=America/Santiago:20261218T110000
 SUMMARY:Bici 60' con Benja cargada + 30' sola · escaladora
@@ -376,8 +382,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261219@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -393,8 +399,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261220@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -410,8 +416,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261221@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261221T073000
 DTEND;TZID=America/Santiago:20261221T110000
 SUMMARY:Bici larga 3 h con Benja\, Cajón del Maipo
@@ -438,8 +444,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261222@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261222T090000
 DTEND;TZID=America/Santiago:20261222T102000
 SUMMARY:Fuerza A pre-salida + VO₂max 4×2' de cierre
@@ -467,8 +473,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261223@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261223T080000
 DTEND;TZID=America/Santiago:20261223T130000
 SUMMARY:Cerro ~800–1.000 m D+ con 8 kg\, con Benja
@@ -490,8 +496,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261224@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261224T090000
 DTEND;TZID=America/Santiago:20261224T101500
 SUMMARY:Bici Z2 60' cargada con Benja + cadera
@@ -508,8 +514,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261225@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -524,8 +530,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261226@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -540,8 +546,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261227@rumbo-al-sur
-DTSTAMP:20261211T134005Z
-LAST-MODIFIED:20261211T134005Z
+DTSTAMP:20261214T190737Z
+LAST-MODIFIED:20261214T190737Z
 DTSTART;TZID=America/Santiago:20261227T194500
 DTEND;TZID=America/Santiago:20261227T211500
 SUMMARY:Viaje · bus 19:45 a Puerto Montt
