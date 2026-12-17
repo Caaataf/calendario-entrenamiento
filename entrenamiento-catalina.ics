@@ -24,8 +24,8 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cata-plan-20261207@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261207T090000
 DTEND;TZID=America/Santiago:20261207T101500
 SUMMARY:Bici Z2 45' en el gimnasio + cadera + paseo de reconocimiento
@@ -50,8 +50,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261208@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261208T090000
 DTEND;TZID=America/Santiago:20261208T104000
 SUMMARY:Feriado · Fuerza A + cadera + bici en la calle 75'
@@ -94,8 +94,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261209@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261209T090000
 DTEND;TZID=America/Santiago:20261209T101500
 SUMMARY:Cardio · Umbral 3×8' (referencia) + caminadora 10 % con 6 kg
@@ -119,8 +119,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261210@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -161,8 +161,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261211@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261211T090000
 DTEND;TZID=America/Santiago:20261211T111500
 SUMMARY:Umbral 3×8' + circuito con mochila + bici Z2 larga (de día\, an
@@ -215,8 +215,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261212@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -231,8 +231,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261213@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -247,8 +247,8 @@ DESCRIPTION:[S10 · 7–13 dic · Gimnasio a fondo · reconocer la bici]\
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261214@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 TRANSP:TRANSPARENT
@@ -275,8 +275,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261215@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261215T090000
 DTEND;TZID=America/Santiago:20261215T101500
 SUMMARY:Fuerza A + bici en la calle 1 h 15 con Benja
@@ -313,8 +313,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261216@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261216T090000
 DTEND;TZID=America/Santiago:20261216T112000
 SUMMARY:Bici larga 2 h en la calle + cadera
@@ -340,8 +340,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261217@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -352,40 +352,40 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
  ento (sin dormir y sin tiempo). Se juntan la bici larga de ayer y el ens
  ayo con mochila de hoy en dos sesiones\, en los mismos horarios y con el
   mismo orden que Benja: en la mañana (hasta las 13:45) la caminadora co
- n mochila y en la noche (desde las 21:00) la bici. La bici larga baja de
-  2 h a ~1 h en estática. Mañana 18/12 sigue igual (bici con Benja).\n\
- nSesión 1 · Hasta las 13:45 · Ensayo con la mochila de Cochamó (~1 h
-  20\, junto a Benja)\nBici estática 15 min Z2 (70–90 W\, frases compl
- etas) → caminadora 50 min al 10 % con la mochila de Cochamó (máx. 10
-  kg)\, 4–4\,5 km/h\, sin barras\, RPE 5–6. Sube la inclinación de a
-  poco: 2 min al 5 %\, 2 min al 8 %\, luego 10 %. → 5 min en plano → 
- rutina de cadera.\nBenja hace 60 min con su mochila\; tú 50 (si vas bie
- n\, sigue con él hasta los 60).\n\nAnota: peso real de la mochila\, roc
- es de hombros y cadera\, calzado\, molestias de cadera y rodillas.\n\nRu
- tina de cadera (10 min\, no se salta)\n· 90/90 de cadera 5/lado\n· Est
- iramiento de flexor de cadera en rodilla 2×40 s/lado\n· Puente de glú
- teo a una pierna 2×12/lado\n· Almeja en máquina de abductores 2×15\n
- · Paso lateral 2×15/lado\n· Plancha lateral 2×30 s/lado\n\nSesión 2
-  · Desde las 21:00 · Bici umbral + Z2 larga (~1 h 20)\nBici estática 
- 10 min suave → 3×5 min a RPE 7 (105–120 W\, 85–95 RPM\, frases de
-  3–5 palabras) con 3 min suaves entre ellos → 45 min Z2 a 70–90 W 
- (reemplaza la bici larga de ayer) → 5 min suave.\nBenja hace VO₂max 
- 5×3' en paralelo: tú haces tus 3×5' de umbral y después la Z2.\nCena
-  liviana antes o algo pequeño al llegar: no entrenes en ayunas. Si la r
- odilla molesta 3/10 o más\, pasa a la elíptica.\n\nAnota: vatios y FC 
- de cada bloque de 5'\, minutos de Z2.\n\nCuándo parar\nDolor muscular (
- agujetas) = normal\, se entrena igual.\nReduce si la cadera o las rodill
- as duelen 3/10 o más\, si el dolor sube durante la serie o dura más de
-  24 h.\nDetén y avisa si hay dolor articular agudo\, hinchazón\, hormi
- gueo o una rodilla que se traba.\n\nSI NO SE HACE LA SALIDA (gimnasio): 
- Si en la noche no alcanzas: 10 min suave + 2×5' a RPE 7 + 20 min Z2 + c
- adera (~50 min).\n\nPlan y registro: https://claude.ai/artifact/CWSMhbL2
- m4XsGu14EDeSWH
+ n mochila y en la noche (desde las 21:00) la bici. La bici larga de 2 h 
+ queda en 1 h 15 en estática (umbral + 60' Z2) por el tiempo disponible.
+  Mañana 18/12 sigue igual (bici con Benja).\n\nSesión 1 · Hasta las 1
+ 3:45 · Ensayo con la mochila de Cochamó (~1 h 30\, junto a Benja)\nBic
+ i estática 15 min Z2 (70–90 W\, frases completas) → caminadora 60 m
+ in al 10 % con la mochila de Cochamó (máx. 10 kg)\, 4–4\,5 km/h\, si
+ n barras\, RPE 5–6. Sube la inclinación de a poco: 2 min al 5 %\, 2 m
+ in al 8 %\, luego 10 %. → 5 min en plano → rutina de cadera.\nLos mi
+ smos 60 min que Benja con su mochila.\n\nAnota: peso real de la mochila\
+ , roces de hombros y cadera\, calzado\, molestias de cadera y rodillas.\
+ n\nRutina de cadera (10 min\, no se salta)\n· 90/90 de cadera 5/lado\n
+ · Estiramiento de flexor de cadera en rodilla 2×40 s/lado\n· Puente d
+ e glúteo a una pierna 2×12/lado\n· Almeja en máquina de abductores 2
+ ×15\n· Paso lateral 2×15/lado\n· Plancha lateral 2×30 s/lado\n\nSes
+ ión 2 · Desde las 21:00 · Bici umbral + Z2 larga (~1 h 35)\nBici est
+ ática 10 min suave → 3×5 min a RPE 7 (105–120 W\, 85–95 RPM\, fr
+ ases de 3–5 palabras) con 3 min suaves entre ellos → 60 min Z2 a 70
+ –90 W (reemplaza la bici larga de ayer) → 5 min suave.\nBenja hace V
+ O₂max 5×3' en paralelo: tú haces tus 3×5' de umbral y después la Z
+ 2.\nCena liviana antes o algo pequeño al llegar: no entrenes en ayunas.
+  Si la rodilla molesta 3/10 o más\, pasa a la elíptica.\n\nAnota: vati
+ os y FC de cada bloque de 5'\, minutos de Z2.\n\nCuándo parar\nDolor mu
+ scular (agujetas) = normal\, se entrena igual.\nReduce si la cadera o la
+ s rodillas duelen 3/10 o más\, si el dolor sube durante la serie o dura
+  más de 24 h.\nDetén y avisa si hay dolor articular agudo\, hinchazón
+ \, hormigueo o una rodilla que se traba.\n\nSI NO SE HACE LA SALIDA (gim
+ nasio): Si en la noche no alcanzas: 10 min suave + 2×5' a RPE 7 + 20 mi
+ n Z2 + cadera (~50 min).\n\nPlan y registro: https://claude.ai/artifact/
+ CWSMhbL2m4XsGu14EDeSWH
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261218@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261218T090000
 DTEND;TZID=America/Santiago:20261218T110000
 SUMMARY:Bici 60' con Benja cargada + 30' sola · escaladora
@@ -409,8 +409,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261219@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -426,8 +426,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261220@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -443,8 +443,8 @@ DESCRIPTION:[S11 · 14–20 dic · Gimnasio a fondo · salidas en bici m
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261221@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261221T073000
 DTEND;TZID=America/Santiago:20261221T110000
 SUMMARY:Bici larga 3 h con Benja\, Cajón del Maipo
@@ -471,8 +471,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261222@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261222T090000
 DTEND;TZID=America/Santiago:20261222T102000
 SUMMARY:Fuerza A pre-salida + VO₂max 4×2' de cierre
@@ -500,8 +500,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261223@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261223T080000
 DTEND;TZID=America/Santiago:20261223T130000
 SUMMARY:Cerro ~800–1.000 m D+ con 8 kg\, con Benja
@@ -523,8 +523,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261224@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261224T090000
 DTEND;TZID=America/Santiago:20261224T101500
 SUMMARY:Bici Z2 60' cargada con Benja + cadera
@@ -541,8 +541,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261225@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -557,8 +557,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261226@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -573,8 +573,8 @@ DESCRIPTION:[S12 · 21–27 dic · Salidas largas en bici y cerro · sali
 END:VEVENT
 BEGIN:VEVENT
 UID:cata-plan-20261227@rumbo-al-sur
-DTSTAMP:20261217T144613Z
-LAST-MODIFIED:20261217T144613Z
+DTSTAMP:20261217T150200Z
+LAST-MODIFIED:20261217T150200Z
 DTSTART;TZID=America/Santiago:20261227T194500
 DTEND;TZID=America/Santiago:20261227T211500
 SUMMARY:Viaje · bus 19:45 a Puerto Montt
